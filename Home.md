@@ -130,4 +130,7 @@ If the mayor would by lynched during the day, they reveal that they are the mayo
 During the night, the assassin selects a target by using "target \<nick\>" in PM. If the assassin would die for any reason other than idling out/quitting, they kill their selected target as well. If their target dies and the assassin is still alive, they may select a new target the following night. Assassins may not change which target they have selected.
 
 ### Amnesiac
+The amnesiac forgot who they are, and need to wait until night 3 before they remember what their actual role is. An amnesiac cannot use their special powers until they remember their role. Amnesiacs are on the village team and are seen as villagers by the seer and oracle while they are still forgetful; once they remember their role they join the appropriate team and all rules of their normal role apply. Wolves, werecrows, wolf cubs, roles with night 1 only powers, and most roles with no special powers of their own cannot be the amnesiac.
+
 ### Bureaucrat
+The bureaucrat's vote counts twice when voting to lynch during the day. Every role has the possibility of being the bureaucrat.
