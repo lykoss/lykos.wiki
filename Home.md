@@ -103,6 +103,7 @@ If the vengeful ghost dies for any reason other than idling out/quitting, they s
 
 ### Clone
 During the first night, the clone chooses someone to copy by using "clone \<nick\>" in PM. If their target dies for any reason, the clone turns into any roles and templates that target has, and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle.
+> I think there's a problem with that... what happens if the clone does not use this command in the first night? The night will end after 2 minutes and the clone... has no role for the rest of the game? Or is a clone target randomly chosen? ~ToBeFree
 
 ### Crazed Shaman
 The crazed shaman is similar to the shaman in that they give a totem away every night by using "give \<nick\>" in PM. Like the shaman, they cannot give a totem to the same person multiple nights in a row. Unlike the shaman, they are not told which totem they are giving away, so it is completely random. The crazed shaman is seen as such by the seer, but is seen as a villager by the oracle. The crazed shaman wins in addition to the normal winners if they are alive at the end of the game.
