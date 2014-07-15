@@ -28,7 +28,7 @@ The bodyguard is able to guard someone at night by using "guard \<nick\>" in PM.
 The detective is able to identify someone during the day by using "id \<nick\>" in PM. Their true role is revealed to the detective with 100% accuracy, however this accuracy comes at a cost. There is a 40% chance that the detective's identity is revealed to the wolves each time they use their power.
 
 ### Village Elder
-The village elder has no inherent special powers. Due to their age, they will automatically die on night (number of wolves + werecrows + wolf cubs still in the game + 1). The village elder is seen as a villager by the seer and oracle. The village elder is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
+The village elder has no inherent special powers. Due to their age, they will automatically die on night (number of wolves + werecrows + wolf cubs still in the game + 1). The village elder is seen as a villager by the seer and oracle. The village elder is a hidden role, meaning that not even the player who is the village elder knows their own role until they die or the detective IDs them.
 
 ### Time Lord
 If the time lord is lynched during the day, the day and night timers are reduced significantly. Day drops to 90 seconds total, and night 60 seconds. This reduction does not happen if the time lord is killed for any other reason. The time lord is seen as a villager by the seer and oracle. The time lord is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
