@@ -1,3 +1,5 @@
+# Please enable issues on this repository :) ~ToBeFree
+
 This fork of lykoss/lykos expands the number of roles from 11 to 35. All of the roles (new and old) are detailed below for convenience.
 
 ## Village Team
