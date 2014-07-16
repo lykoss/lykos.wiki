@@ -36,7 +36,7 @@ The village elder has no inherent special powers. Due to their age, they will au
 If the time lord is lynched during the day, the day and night timers are reduced significantly. Day drops to 90 seconds total, and night 60 seconds. This reduction does not happen if the time lord is killed for any other reason. The time lord is seen as a villager by the seer and oracle. The time lord is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
 
 ### Matchmaker
-During the first night only, the matchmaker may choose two players to be lovers by using "choose \<nick1\> and \<nick2\>" in PM. If one lover dies for any reason, the other cannot bear the loss and commits suicide. The matchmaker may choose themselves as one of the lovers. The matchmaker is seen as villager by the seer and oracle.
+During the first night only, the matchmaker may choose two players to be lovers by using "choose \<nick1\> and \<nick2\>" in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any reason, the other cannot bear the loss and commits suicide. The matchmaker may choose themselves as one of the lovers. The matchmaker is seen as villager by the seer and oracle. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
 
 ### Mad Scientist
 If the mad scientist is lynched during the day, they throw a potent chemical concoction which kills the players who joined immediately before and after them. If those players are already dead, nothing happens. This does not happen if the mad scientist is killed for any other reason. The mad scientist is seen as a wolf by the seer and oracle, despite being on the village team.
@@ -103,7 +103,6 @@ If the vengeful ghost dies for any reason other than idling out/quitting, they s
 
 ### Clone
 During the first night, the clone chooses someone to copy by using "clone \<nick\>" in PM. If their target dies for any reason, the clone turns into any roles and templates that target has, and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle.
-> I think there's a problem with that... what happens if the clone does not use this command in the first night? The night will end after 2 minutes and the clone... has no role for the rest of the game? Or is a clone target randomly chosen? ~ToBeFree
 
 ### Crazed Shaman
 The crazed shaman is similar to the shaman in that they give a totem away every night by using "give \<nick\>" in PM. Like the shaman, they cannot give a totem to the same person multiple nights in a row. Unlike the shaman, they are not told which totem they are giving away, so it is completely random. The crazed shaman is seen as such by the seer, but is seen as a villager by the oracle. The crazed shaman wins in addition to the normal winners if they are alive at the end of the game.
@@ -119,9 +118,6 @@ Templates are additional roles that are added on top of the role a player is ass
 
 ### Cursed Villager
 A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, wolves, werecrows, wolf cubs, mad scientists, monsters, and fools may never be cursed.
-> Maybe seers and oracles will be able to be cursed in later versions (?)
-> If woffle does not reject the idea, a "cursed oracle" will be referred to as "Cassandra". ;)
-
 
 ### Gunner
 A gunner is given a gun that shoots special silver bullets. They can use the gun by using "!shoot \<nick\>" in channel during the day. If a wolf, werecrow, or wolf cub is hit, they die immediately. Every other role has a small chance of dying but will probably just be wounded instead. A wounded person is unable to participate in the vote and will cause the number of wolves vs villagers to be recalculated to determine if the wolf team wins. The gunner also has a chance to miss and for the gun to explode, killing the gunner. Wolf team roles, fools, and lycans may never be the gunner. If a gunner is killed by the wolves at night and they have bullets remaining, they have a 25% chance to kill a wolf. If there are bullets remaining after that, the wolves will pick up the gun and have 1 bullet at their disposal.
