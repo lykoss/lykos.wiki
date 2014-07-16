@@ -27,6 +27,9 @@ The bodyguard is able to guard someone at night by using "guard \<nick\>" in PM.
 ### Detective
 The detective is able to identify someone during the day by using "id \<nick\>" in PM. Their true role is revealed to the detective with 100% accuracy, however this accuracy comes at a cost. There is a 40% chance that the detective's identity is revealed to the wolves each time they use their power.
 
+### Augur
+The augur is able to determine what side a player is on by using "see \<nick\>" in PM at night. Similar to the detective, their true side at the current time is revealed with 100% accuracy. A blue aura indicates the player is on the village team, a red aura indicates wolf team (including cultists and minions), and a grey aura indicates a true neutral role (fool, crazed shaman, and vengeful ghost). Be wary about trusting blues though, as lycans will show as blue before they turn and lovers with wolf partners may have ulterior motives...
+
 ### Village Elder
 The village elder has no inherent special powers. Due to their age, they will automatically die on night (number of wolves + werecrows + wolf cubs still in the game + 1). The village elder is seen as a villager by the seer and oracle. The village elder is a hidden role, meaning that not even the player who is the village elder knows their own role until they die or the detective IDs them.
 
