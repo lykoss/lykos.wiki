@@ -49,7 +49,7 @@ Once per game at night, the hunter may kill someone by using "kill \<nick\>" in 
 Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use "give \<nick\>" to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below.
 
 #### Death Totem
-Whomever is given the death totem will automatically die the following day. The guardian angel, bodyguard, and protection totem (in the event multiple shamans are in play) will be able to save them. A harlot visiting the recipient of the death totem does not die, although a harlot receiving one will die regardless of whether or not they visit.
+Whomever is given the death totem will automatically die the following day. A harlot visiting the recipient of the death totem does not die, although a harlot receiving one will die regardless of whether or not they visit.
 
 #### Revealing Totem
 If the person with the revealing totem is lynched during the day, they will survive and have their role revealed to the channel instead. Traitors will appear as villagers, but everyone else will appear as their actual role.
