@@ -1,4 +1,4 @@
-This fork of lykoss/lykos expands the number of roles from 11 to 35. All of the roles (new and old) are detailed below for convenience.
+This fork of lykoss/lykos expands the number of roles from 11 to 36. All of the roles (new and old) are detailed below for convenience.
 
 ## Village Team
 The village team wins when they lynch or otherwise kill every wolf, wolf cub, and werecrow. Other members of the wolf team do not count towards determining this win condition.
