@@ -91,7 +91,7 @@ The traitor has no inherent special powers. However, should all of the wolves an
 Each night, the hag can hex someone by using "hex \<nick\>" in PM. A hexed player is silenced and cannot use any special powers the following day or the night after that. Hags are seen as villagers by the seer and oracle. Hags have access to wolf chat - all PMs sent to the bot by hags are sent to every other role with wolf chat access.
 
 ### Sorcerer
-Each night, the sorcerer can observe another player to determine if they are a seer or oracle by using "observe \<nick\>" in PM. Unlike the werecrow, the sorcerer is given the results of the observation instantly and can correctly determine seers and oracles even if they did not use their powers that night. Sorcerers are seen as villagers by the seer and oracle. Sorcerers have access to wolf chat - all PMs sent to the bot by sorcerers are sent to every other role with wolf chat access.
+Each night, the sorcerer can observe another player to determine if they are a seer, oracle, or augur by using "observe \<nick\>" in PM. Unlike the werecrow, the sorcerer is given the results of the observation instantly and can correctly determine seers/oracles/augurs even if they did not use their powers that night. Sorcerers are seen as villagers by the seer and oracle. Sorcerers have access to wolf chat - all PMs sent to the bot by sorcerers are sent to every other role with wolf chat access.
 
 ## Neutral
 Neutral roles have their own win conditions. Some of them may start on one side and flip to the other, others never take sides and can only win if special conditions are met.
