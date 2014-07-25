@@ -64,7 +64,7 @@ The person with the silence totem is unable to use any special powers they may h
 If the person with the desperation totem is lynched during the day, the last person to vote them will also die.
 
 #### Protection Totem
-The person with the protection totem cannot die via external means (such as wolves, hunter, death totems, and vengeful ghosts) the night they are given the totem. Events that would cause them to automatically die, such as the village elder and lovers, are not protected against.
+The person with the protection totem cannot die via external means (such as wolves, hunter, assassins, and vengeful ghosts) except for death totems the night they are given the totem. Death totems will still kill someone given a protection totem. Additionally, events that would cause them to automatically die, such as the village elder and lovers, are not protected against.
 
 ## Wolf Team
 The wolf team wins when the number of players with wolf chat access equal or outnumber the number of players without access ("villagers").
