@@ -127,7 +127,7 @@ A gunner is given a gun that shoots special silver bullets. They can use the gun
 A gunner will be a sharpshooter instead with a 20% chance. Sharpshooters get fewer bullets than regular gunners, but they always hit their target and their target will always die regardless of whether or not they are a wolf. Since gunners are converted to sharpshooters, the same restrictions apply as above. If a sharpshooter is killed by the wolves at night and they have bullets remaining, they have a 25% chance to kill a wolf. If there are bullets remaining after that, the wolves will pick up the gun and have 1 bullet at their disposal.
 
 ### Mayor
-If the mayor would by lynched during the day, they reveal that they are the mayor and nobody is lynched that day. A mayor that has previously been revealed will be lynched as normal. The fool cannot be the mayor.
+If the mayor would by lynched during the day, they reveal that they are the mayor and nobody is lynched that day. A mayor that has previously been revealed will be lynched as normal. The fool, monster, and jester cannot be the mayor.
 
 ### Assassin
 During the night, the assassin selects a target by using "target \<nick\>" in PM. If the assassin would die for any reason other than idling out/quitting, they kill their selected target as well. If their target dies and the assassin is still alive, they may select a new target the following night. Assassins may not change which target they have selected.
