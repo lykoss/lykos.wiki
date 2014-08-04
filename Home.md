@@ -36,9 +36,6 @@ The village elder has no inherent special powers. Due to their age, they will au
 ### Time Lord
 If the time lord is lynched during the day, the day and night timers are reduced significantly. Day drops to 90 seconds total, and night 60 seconds. This reduction does not happen if the time lord is killed for any other reason. The time lord is seen as a villager by the seer and oracle. The time lord is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
 
-### Matchmaker
-During the first night only, the matchmaker may choose two players to be lovers by using "choose \<nick1\> and \<nick2\>" in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide. The matchmaker may choose themselves as one of the lovers. The matchmaker is seen as matchmaker by the seer and villager by the oracle. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
-
 ### Mad Scientist
 If the mad scientist is lynched during the day, they throw a potent chemical concoction which kills the players who joined immediately before and after them. If those players are already dead, nothing happens. This does not happen if the mad scientist is killed for any other reason. The mad scientist is seen as a wolf by the seer and oracle, despite being on the village team.
 
@@ -95,6 +92,9 @@ Each night, the sorcerer can observe another player to determine if they are a s
 
 ## Neutral
 Neutral roles have their own win conditions. Some of them may start on one side and flip to the other, others never take sides and can only win if special conditions are met.
+
+### Matchmaker
+During the first night only, the matchmaker may choose two players to be lovers by using "choose \<nick1\> and \<nick2\>" in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide. The matchmaker may choose themselves as one of the lovers. The matchmaker is seen as matchmaker by the seer and villager by the oracle. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
 
 ### Lycan
 Lycans have no inherent powers, and begin the game on the village team. However, if a lycan is targeted by the wolves at night, they turn into a wolf instead of dying (thus joining the wolf team). Lycans are seen as villagers by the seer and oracle.
