@@ -46,25 +46,52 @@ If the mad scientist is lynched during the day, they throw a potent chemical con
 Once per game at night, the hunter may kill someone by using "kill \<nick\>" in PM. They may choose not to kill anyone during a particular night by using "pass" in PM instead.
 
 ### Shaman
-Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use "give \<nick\>" to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below.
+Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use "give \<nick\>" to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans and (CS) if they are available to crazed shamans.
 
-#### Death Totem
+#### Death Totem (S, CS)
 Whomever is given the death totem will automatically die the following day. A harlot visiting the recipient of the death totem does not die, although a harlot receiving one will die regardless of whether or not they visit.
 
-#### Revealing Totem
+#### Revealing Totem (S, CS)
 If the person with the revealing totem is lynched during the day, they will survive and have their role revealed to the channel instead. Traitors will appear as villagers, but everyone else will appear as their actual role.
 
-#### Narcolepsy Totem
-The person with the narcolepsy totem is unable to participate in the vote during the next day. In terms of counting even number of wolves vs villagers, they are considered the same as a wounded target from the gunner.
-
-#### Silence Totem
+#### Silence Totem (S, CS)
 The person with the silence totem is unable to use any special powers they may have during the day and the following night phase (so they are silenced the night after being given the totem).
 
-#### Desperation Totem
+#### Desperation Totem (S, CS)
 If the person with the desperation totem is lynched during the day, the last person to vote them will also die.
 
-#### Protection Totem
+#### Protection Totem (S, CS)
 The person with the protection totem cannot die via external means (such as wolves, hunter, assassins, and vengeful ghosts) except for death totems the night they are given the totem. Death totems will still kill someone given a protection totem. Additionally, events that would cause them to automatically die, such as the village elder and lovers, are not protected against.
+
+#### Impatience Totem (S, CS)
+The person with the impatience totem is counted as having voted for everyone except for themselves. They may still !vote, but they are counted regardless of whether or not they do. Equal numbers of Pacifism and Impatience totems cancel each other out, making the person with both totems !vote normally.
+
+#### Pacifism Totem (S, CS)
+The person with the pacifism totem is counted as never having voted. They may still !vote, but their vote does not count. Equal numbers of Pacifism and Impatience totems cancel each other out, making the person with both totems !vote normally.
+
+#### Influence Totem (S, CS)
+The person with the influence totem has their votes counted twice. This does not stack with the bureaucrat template, and if the person is pacifist/narcoleptic their vote does not count anyway, so this totem is useless in that scenario.
+
+#### Narcolepsy Totem (CS)
+The person with the narcolepsy totem is unable to participate in the vote during the next day. In terms of counting even number of wolves vs villagers, they are considered the same as a wounded target from the gunner, unlike the pacifism totem.
+
+#### Exchange Totem (CS)
+The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
+
+#### Lycanthropy Totem (CS)
+If the bearer of the lycanthropy totem is targeted by wolves the following night, they become a wolf instead of dying. They do not keep their former role, but do keep any templates they have.
+
+#### Luck Totem (CS)
+If the bearer of the luck totem is targeted during the next day and night for any reason, the person targeting them will instead target one of the players directly adjacent to them, according to !join order. Dead players are skipped when considering who is adjacent.
+
+#### Pestilence Totem (CS)
+If the bearer of the pestilence totem is killed by wolves the following night, the wolves become ill and will be unable to kill the night after.
+
+#### Retribution Totem (CS)
+If the bearer of the retribution totem would be killed the night they receive the totem, they also kill one person targeting them, selected at random. If a dead vengeful ghost is selected this way, that vengeful ghost will no longer be able to kill.
+
+#### Misdirection Totem (CS)
+If the bearer of the misdirection totem would use a power the following day and night, they miss their intended target and instead target on of the players directly adjacent to them, according to !join order. Dead players are skipped when considering who is adjacent.
 
 ## Wolf Team
 The wolf team wins when the number of players with wolf chat access equal or outnumber the number of players without access ("villagers").
