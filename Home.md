@@ -40,7 +40,7 @@ If the time lord is lynched during the day, the day and night timers are reduced
 During the first night only, the matchmaker may choose two players to be lovers by using "choose \<nick1\> and \<nick2\>" in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide. The matchmaker may choose themselves as one of the lovers. The matchmaker is seen as matchmaker by the seer and villager by the oracle. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
 
 ### Mad Scientist
-If the mad scientist is lynched during the day, they throw a potent chemical concoction which kills the players who joined immediately before and after them. If those players are already dead, nothing happens. This does not happen if the mad scientist is killed for any other reason. The mad scientist is seen as a wolf by the seer and oracle, despite being on the village team.
+If the mad scientist dies for any reason other than idling out or quitting, they throw a potent chemical concoction which kills the players who joined immediately before and after them. If those players are already dead, nothing happens. The mad scientist is seen as a wolf by the seer and oracle, despite being on the village team.
 
 ### Hunter
 Once per game at night, the hunter may kill someone by using "kill \<nick\>" in PM. They may choose not to kill anyone during a particular night by using "pass" in PM instead.
