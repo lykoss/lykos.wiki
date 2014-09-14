@@ -70,7 +70,7 @@ Whoever is given the death totem will automatically die the following day. A har
 
 ### Revealing Totem (S, CS)
 
-If the person with the revealing totem is lynched during the day, they will survive and have their role revealed to the channel instead.  Traitors will appear as villagers, but everyone else will appear as their actual role.
+If the person with the revealing totem is lynched during the day, they will survive and have their role revealed to the channel instead. Everyone else will appear as their actual role, including the traitor and the amnesiac. When an amnesiac is lynched they will immediately remember their new role.
 
 ### Silence Totem (S, CS)
 
@@ -90,7 +90,7 @@ The person with the impatience totem is counted as having voted for everyone exc
 
 ### Pacifism Totem (S, CS)
 
-The person with the pacifism totem is counted as never having voted.  They may still vote, but their vote does not count. Equal numbers of Pacifism and Impatience totems cancel each other out, making the person with both totems vote normally.
+The person with the pacifism totem is counted as abstaining. It won't show up in !votes that they are abstaining. They may still use !vote, but their vote does not count. Equal numbers of Pacifism and Impatience totems cancel each other out, making the person with both totems vote normally.
 
 ### Influence Totem (S, CS)
 
@@ -102,7 +102,7 @@ The person with the narcolepsy totem is unable to participate in the vote during
 
 ### Exchange Totem (CS)
 
-The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
+The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. All previous actions such as a harlot visiting are retracted. A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
 
 ### Lycanthropy Totem (CS)
 
@@ -118,7 +118,7 @@ If the bearer of the pestilence totem is killed by wolves the following night, t
 
 ### Retribution Totem (CS)
 
-If the bearer of the retribution totem would be killed the night they receive the totem, they also kill one person targeting them, selected at random. If a dead vengeful ghost is selected this way, that vengeful ghost will no longer be able to kill.
+If the bearer of the retribution totem would be killed the night they receive the totem, they also kill one person targeting them, selected at random. This can kill wolf cubs, but not traitor or observing werecrows. If a dead vengeful ghost is selected this way, that vengeful ghost will no longer be able to kill.
 
 ### Misdirection Totem (CS)
 
