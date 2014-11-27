@@ -102,7 +102,7 @@ The person with the narcolepsy totem is unable to participate in the vote during
 
 ### Exchange Totem (CS)
 
-The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. All previous actions such as a harlot visiting are retracted (harlot and bodyguard target get told their visitor disappeared). A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
+The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. All previous actions such as a harlot visiting are retracted (harlot, bodyguard, and GA target get told their visitor disappeared). A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
 
 ### Lycanthropy Totem (CS)
 
