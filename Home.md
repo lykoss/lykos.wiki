@@ -46,7 +46,7 @@ The village elder has no inherent special powers. Due to their age, they will au
 
 ## Time Lord
 
-If the time lord is lynched during the day, the day and night timers are reduced significantly. Day drops to 90 seconds total, and night 60 seconds. This reduction does not happen if the time lord is killed for any other reason. The time lord is seen as a villager by the seer and oracle. The time lord is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
+If the time lord dies through any method other than idling / quitting, the day and night timers are reduced significantly. Day drops to 90 seconds total, and night 60 seconds. The time lord is seen as a villager by the seer and oracle. The time lord is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
 
 ## Matchmaker
 
@@ -102,7 +102,7 @@ The person with the narcolepsy totem is unable to participate in the vote during
 
 ### Exchange Totem (CS)
 
-The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. All previous actions such as a harlot visiting are retracted. A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
+The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. All previous actions such as a harlot visiting are retracted (harlot and bodyguard target get told their visitor disappeared). A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
 
 ### Lycanthropy Totem (CS)
 
@@ -178,7 +178,7 @@ The amnesiac forgot who they are, and need to wait until night 3 before they rem
 
 ## Clone
 
-During the first night, the clone chooses someone to copy by using `clone <nick>` in PM. If their target dies for any reason, the clone turns into any roles and templates that target has, and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle.
+During the first night, the clone chooses someone to copy by using `clone <nick>` in PM. If their target dies for any reason, the clone turns into any roles and templates that target has, and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle. If a clone forgets to pick a target on night one, it will pick a random target for them automatically.
 
 ## Crazed Shaman
 
@@ -218,7 +218,7 @@ If the mayor would by lynched during the day, they reveal that they are the mayo
 
 ## Assassin
 
-During the night, the assassin selects a target by using `target <nick>` in PM. If the assassin would die for any reason other than idling out/quitting, they kill their selected target as well. If their target dies and the assassin is still alive, they may select a new target the following night. Assassins may not change which target they have selected.
+During the night, the assassin selects a target by using `target <nick>` in PM. If the assassin would die for any reason other than idling out/quitting, they kill their selected target as well. If their target dies and the assassin is still alive, they may select a new target the following night. Assassins may not change which target they have selected. If an assassin forgets to pick a target on a night they are allowed to, it will pick a random target for them automatically.
 
 ## Bureaucrat
 
