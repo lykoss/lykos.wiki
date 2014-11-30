@@ -1,6 +1,6 @@
 There are 10 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 10 are picked randomly during play, the last 3 can only be picked by a majority vote.
 
-If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 7). If around half of the players vote for a specific game mode, it will be guaranteed to appear as long as their are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
+If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 7). If half of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
 ## Default
 **Players:** 4 - 24  
