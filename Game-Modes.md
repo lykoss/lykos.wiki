@@ -1,10 +1,10 @@
-There are 10 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 10 are picked randomly during play, the last 3 can only be picked by a majority vote.
+There are 10 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 10 are picked randomly during play, the last 4 can only be picked by a majority vote.
 
-If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 7). If half of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
+If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If half of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
 ## Default
 **Players:** 4 - 24  
-**Frequency:** 10  
+**Frequency:** 15  
 The default game mode. This mode has cultist appear at 7p only, and the neutral crazed shaman at 9. Also watch out for lovers at 11p and monster which can steal wins at 16p. This mode is also the most likely to appear out of any game mode.
 
 ## Foolish
@@ -22,23 +22,23 @@ Mad scientist appears in this game mode, which is a village safe that is seen wo
 **Frequency:** 4  
 The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still staying the same.
 
-## Noreveal
-**Players:** 4 - 21  
-**Frequency:** 2  
-In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Crazed shaman also appears at only 6p and clone at 15p
-
 ## Lycan
 **Players:** 7 - 21  
-**Frequency:** 2  
+**Frequency:** 1  
 This game mode is centered around lycans. There aren't many wolves (2 at 9p and 3 at 15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. The least tested of the new game modes.
 
 ## Aleatoire
 **Players:** 4 - 24  
-**Frequency:** 2  
+**Frequency:** 3  
 This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (4/20), protection (8/20), silence (2/20), desperation (1/20), pestilence (1/20), or retribution (4/20). Also gunner always turns into sharpshooter at 10p. There is a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p
 
 ***
-The following game modes can only be picked if the majority of the players vote for it
+The following game modes can only be picked if half of the players vote for it
+
+## Noreveal
+**Players:** 4 - 21  
+**Frequency:** 0  
+In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Crazed shaman also appears at only 6p and clone at 15p
 
 ## Rapidfire
 **Players:** 6 - 24  
