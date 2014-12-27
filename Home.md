@@ -124,6 +124,10 @@ If the bearer of the retribution totem would be killed the night they receive th
 
 If the bearer of the misdirection totem would use a power the following day and night, they miss their intended target and instead target on of the players directly adjacent to them, according to !join order. Dead players are skipped when considering who is adjacent.
 
+## Doctor
+
+The doctor has a number of immunizations that they can hand out during the day by using `give <nick>` in PM. Immunizing a lycan reverts them into a normal villager. Additionally, anyone that is immunized will die instead of being turned into a wolf should the alpha wolf bites them. Be wary, however, because should you immunize someone that has already been bitten by the alpha wolf you will simply accelerate them turning into a wolf instead of curing them!
+
 # Wolf Team
 
 The wolf team wins when the number of players with wolf chat access equal or outnumber the number of players without access ("villagers").
@@ -139,6 +143,10 @@ The werecrow can kill a target just like the wolves, however they can also trans
 ## Wolf Cub
 
 The wolf cub has no inherent powers, but if they die for any reason other than idling out/quitting, the wolves will become angry and will be able to kill two targets the following night. They can do so by using `kill <nick1> [and] <nick2>` in PM. Should all of the wolves and werecrows die, all wolf cubs will immediately turn into wolves, this happens before traitors turn. Wolf cubs are seen as wolf by the seer and oracle and always die if shot by the gunner. Wolf cubs have access to wolf chat - all PMs sent to the bot by wolf cubs are sent to every other role with wolf chat access.
+
+## Alpha Wolf
+
+The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite` command in PM in addition to the regular kill command to turn the wolves' target into a wolf after 3 nights instead of killing them. If the wolves are angry that night and have two kills, you can choose which target to bite by using `bite <nick>` -- note that either way you will only ever bite someone that the wolves have collectively targeted using kill. After 3 nights, the bitten person becomes a wolf. Should any wolves die during that transition period, one night will be deducted from the timer for each wolf that dies.
 
 ## Cultist
 
