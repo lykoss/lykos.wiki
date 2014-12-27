@@ -126,7 +126,7 @@ If the bearer of the misdirection totem would use a power the following day and 
 
 ## Doctor
 
-The doctor has a number of immunizations that they can hand out during the day by using `give <nick>` in PM. Immunizing a lycan reverts them into a normal villager. Additionally, anyone that is immunized will die instead of being turned into a wolf should the alpha wolf bites them. Be wary, however, because should you immunize someone that has already been bitten by the alpha wolf you will simply accelerate them turning into a wolf instead of curing them!
+The doctor has a number of immunizations that they can hand out during the day by using `give <nick>` in PM. Immunizing a lycan reverts them into a normal villager. Additionally, anyone that is immunized will die instead of being turned into a wolf should the alpha wolf bite them. Be wary, however, because if you immunize someone that has already been bitten by the alpha wolf you will simply accelerate them turning into a wolf instead of curing them!
 
 # Wolf Team
 
@@ -146,7 +146,9 @@ The wolf cub has no inherent powers, but if they die for any reason other than i
 
 ## Alpha Wolf
 
-The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite` command in PM in addition to the regular kill command to turn the wolves' target into a wolf after 3 nights instead of killing them. If the wolves are angry that night and have two kills, you can choose which target to bite by using `bite <nick>` -- note that either way you will only ever bite someone that the wolves have collectively targeted using kill. After 3 nights, the bitten person becomes a wolf. Should any wolves die during that transition period, one night will be deducted from the timer for each wolf that dies.
+The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite` command in PM, which does not take any arguments, and they still use the `kill <nick>` command that night. This special bite command will turn the wolves' target into a wolf after 3 nights instead of killing them. This means nobody will die that night, it will instead play a unique message in channel to signify that someone has been bitten. If the wolves are angry that night and have two kills, you get to select which target you wanted to bite by using `bite <nick>` (it will take a nick argument in this case) -- note that either way you will only ever bite someone that the wolves have collectively targeted using kill.
+
+The person who gets bitten knows they are bitten once night ends and are reminded every night, so they can change strategies accordingly. One night will be deducted from the bite timer for each wolf that dies during the transition period, meaning that bitten people may turn into wolves sooner than 3 nights. Once they turn, !stats will still show the roles as if they never turned, meaning nobody knows who it was. !stats also still shows cured lycans as lycan.
 
 ## Cultist
 
@@ -174,7 +176,7 @@ Neutral roles have their own win conditions. Some of them may start on one side 
 
 ## Lycan
 
-Lycans have no inherent powers, and begin the game on the village team.  However, if a lycan is targeted by the wolves at night, they turn into a wolf instead of dying (thus joining the wolf team). Lycans are seen as villagers by the seer and oracle.
+Lycans have no inherent powers, and begin the game on the village team.  However, if a lycan is targeted by the wolves at night, they turn into a wolf instead of dying (thus joining the wolf team). Lycans will revert to being villagers if given an immunization by the doctor. Lycans are seen as villagers by the seer and oracle.
 
 ## Vengeful Ghost
 
