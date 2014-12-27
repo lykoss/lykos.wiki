@@ -4,34 +4,38 @@ If nobody uses !game to vote for a game mode, a random one will be picked with t
 
 ## Default
 **Players:** 4 - 24  
-**Frequency:** 15  
+**Frequency:** 20 (40%)  
 The default game mode. This mode has cultist appear at 7p only, and the neutral crazed shaman at 9. Also watch out for lovers at 11p and monster which can steal wins at 16p. This mode is also the most likely to appear out of any game mode.
 
 ## Foolish
 **Players:** 8 - 24  
-**Frequency:** 7  
+**Frequency:** 8 (16%)  
 Be careful with your lynches because fool is always there, trying to steal the win. Seer is also downgraded to an oracle in this game mode, and clone appears at 11p.
 
 ## Mad
 **Players:** 7 - 22  
-**Frequency:** 7  
+**Frequency:** 8 (16%)  
 Mad scientist appears in this game mode, which is a village safe that is seen wolf, and if killed will also kill the players that joined directly before and after them (if they are still alive). Drunk doesn't appear until 10p and harlot at 15p, so mad scientist might sometimes have to claim. Also, cultist appears at 12p and vengeful ghost at 14p.
 
 ## Classic
 **Players:** 4 - 21  
-**Frequency:** 4  
+**Frequency:** 4 (8%)  
 The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still staying the same.
 
 ## Lycan
 **Players:** 7 - 21  
-**Frequency:** 1  
+**Frequency:** 1 (2%)  
 This game mode is centered around lycans. There aren't many wolves (2 at 9p and 3 at 15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. The least tested of the new game modes.
 
 ## Aleatoire
 **Players:** 4 - 24  
-**Frequency:** 3  
+**Frequency:** 4 (8%)  
 This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (4/20), protection (8/20), silence (2/20), desperation (1/20), pestilence (1/20), or retribution (4/20). Also gunner always turns into sharpshooter at 10p. There is a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p
 
+## Alpha
+**Players:** 4 - 24  
+**Frequency:** 5 (10%)  
+This game mode has the new roles alpha wolf and doctor. Be careful who you trust, because the alpha wolf may bite one of the safes and turn them into a wolf! Alpha wolf and doctor are at 10p, lycan at 7p, GA at 11p and clone is at 20p. There is also no seer, but an oracle instead.
 ***
 The following game modes can only be picked if half of the players vote for it
 
