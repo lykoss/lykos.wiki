@@ -126,7 +126,7 @@ If the bearer of the misdirection totem would use a power the following day and 
 
 ## Doctor
 
-The doctor has a number of immunizations that they can hand out during the day by using `give <nick>` in PM. Immunizing a lycan reverts them into a normal villager. Additionally, anyone that is immunized will die instead of being turned into a wolf should the alpha wolf bite them. Be wary, however, because if you immunize someone that has already been bitten by the alpha wolf you will simply accelerate them turning into a wolf instead of curing them! Immunizations take effect immediately, meaning if you immunize someone and wolves bite that person on the same night, the immunization will take effect first.
+The doctor has a number of immunizations that they can hand out during the day by using `give <nick>` in PM. The immunization will prevent the receiver from ever turning into a wolf. Immunizing a lycan reverts them into a normal villager. Additionally, whenever alpha wolf bites anyone that is immunized, the bite victim will die instead of being turned into a wolf. Be wary, however, because if you immunize someone that has already been bitten by the alpha wolf you will simply accelerate them turning into a wolf instead of curing them!
 
 # Wolf Team
 
