@@ -1,4 +1,4 @@
-The number of roles have been expanded from 11 to 37. All of the roles (new and old) are detailed below for convenience.
+The number of roles have been expanded from 11 to 39. All of the roles (new and old) are detailed below for convenience.
 
 # Village Team
 
