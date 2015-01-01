@@ -1,6 +1,6 @@
 There are 11 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 11 are picked randomly during play, the last 4 can only be picked by a majority vote.
 
-If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If half of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
+If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
 ## Default
 **Players:** 4 - 24  
@@ -38,7 +38,7 @@ This game mode was created Metacity and balanced / added by woffle. It features 
 This game mode has the new roles alpha wolf and doctor. Be careful who you trust, because the alpha wolf may bite one of the safes and turn them into a wolf! Alpha wolf and doctor are at 10p, lycan at 7p, GA at 11p and clone is at 20p. There is also no seer, but an oracle instead.
 ***
 
-The following game modes can only be picked if at least half of the players vote for it.
+The following game modes can only be picked if at least half (>=50%) of the players vote for it. If the vote is split 50/50 then one of the two game modes will be randomly chosen.
 
 ## Noreveal
 **Players:** 4 - 21  
