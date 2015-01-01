@@ -37,7 +37,8 @@ This game mode was created Metacity and balanced / added by woffle. It features 
 **Frequency:** 5 (10%)  
 This game mode has the new roles alpha wolf and doctor. Be careful who you trust, because the alpha wolf may bite one of the safes and turn them into a wolf! Alpha wolf and doctor are at 10p, lycan at 7p, GA at 11p and clone is at 20p. There is also no seer, but an oracle instead.
 ***
-The following game modes can only be picked if half of the players vote for it
+
+The following game modes can only be picked if at least half of the players vote for it.
 
 ## Noreveal
 **Players:** 4 - 21  
