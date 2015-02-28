@@ -1,4 +1,4 @@
-There are 11 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 11 are picked randomly during play, the last 4 can only be picked by a majority vote.
+There are 12 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 12 are picked randomly during play, the last 5 can only be picked by a majority vote.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
@@ -15,25 +15,25 @@ Be careful with your lynches because fool is always there, trying to steal the w
 ## Mad
 **Players:** 7 - 22  
 **Frequency:** 8 (16%)  
-Mad scientist appears in this game mode, which is a village safe that is seen wolf, and if killed will also kill the players that joined directly before and after them (if they are still alive). Drunk doesn't appear until 10p and harlot at 15p, so mad scientist might sometimes have to claim. Also, cultist appears at 12p and vengeful ghost at 14p.
+Mad scientist appears in this game mode, which is a village safe that is seen wolf, and if killed will also kill the players that joined directly before and after them (if they are still alive). Drunk doesn't appear until 10p and harlot at 15p, so mad scientist might sometimes have to claim. Also, cultist appears at 12p and vengeful ghost at 14p. Gunner isn't totally safe in this mode because they can only ever have one bullet.
 
 ## Classic
 **Players:** 4 - 21  
 **Frequency:** 4 (8%)  
-The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still staying the same.
+The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still working the same. You also cannot !abstain in this game mode.
 
 ## Lycan
 **Players:** 7 - 21  
 **Frequency:** 1 (2%)  
-This game mode is centered around lycans. There aren't many wolves (2 at 9p and 3 at 15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. The least tested of the new game modes.
+This game mode is centered around lycans. There aren't many wolves (2 at 10p and traitors at 8p/15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. This game mode also has a clone at 9p and a second clone at 17p.
 
 ## Aleatoire
 **Players:** 4 - 24  
 **Frequency:** 4 (8%)  
-This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (4/20), protection (8/20), silence (2/20), desperation (1/20), pestilence (1/20), or retribution (4/20). Also gunner always turns into sharpshooter at 10p. There is a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p
+This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (4/20), protection (8/20), silence (2/20), desperation (1/20), pestilence (1/20), or retribution (4/20). Also gunner always turns into sharpshooter at 10p. There is a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p.
 
 ## Alpha
-**Players:** 4 - 24  
+**Players:** 7 - 24  
 **Frequency:** 5 (10%)  
 This game mode has the new roles alpha wolf and doctor. Be careful who you trust, because the alpha wolf may bite one of the safes and turn them into a wolf! Alpha wolf and doctor are at 10p, lycan at 7p, GA at 11p and clone is at 20p. There is also no seer, but an oracle instead.
 ***
@@ -59,3 +59,8 @@ Named after drunk gunners, this mode features many gunners (virtually all the no
 **Players:** 10 - 24  
 **Frequency:** 0  
 This mode has 2 wolves, and everyone else is amnesiac. The default role is cultist to prevent amnesiacs from simply voting the wolves and winning then. Night 3, players will receive a random role. It may be a wolf role in wolf chat, or it could be any powerful safe role. Lots of chaos is normal.
+
+## Valentines
+**Players:** 8 - 24  
+**Frequency:** 0  
+In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers.
