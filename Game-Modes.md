@@ -1,4 +1,4 @@
-There are 12 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 7 of the 12 are picked randomly during play, the last 5 can only be picked by a majority vote.
+There are 12 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 8 of the 12 are picked randomly during play, the last 4 can only be picked by a majority vote.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
@@ -40,7 +40,7 @@ This game mode has the new roles alpha wolf and doctor. Be careful who you trust
 ## Noreveal
 **Players:** 4 - 21  
 **Frequency:** 2 (3%)  
-In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Crazed shaman also appears at only 6p and clone at 15p
+In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Clone also appears at 15p
 ***
 
 The following game modes can only be picked if at least half (>=50%) of the players vote for it. If the vote is split 50/50 then one of the two game modes will be randomly chosen.
