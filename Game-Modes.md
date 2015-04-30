@@ -67,5 +67,5 @@ In this game mode, the default role is matchmaker, and there are only two wolves
 
 ## Random
 **Players:** 8 - 24  
-**Frequency:** 0
+**Frequency:** 0  
 True to its name, Random generates a random roleset and provides everyone with a role. In this mode, there are no normal villagers or cultists (if you are villager you must be either vengeful ghost, village elder, or time lord). The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf
