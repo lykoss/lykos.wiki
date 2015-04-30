@@ -1,4 +1,4 @@
-There are 12 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 8 of the 12 are picked randomly during play, the last 4 can only be picked by a majority vote.
+There are 13 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 8 of the 13 are picked randomly during play, the last 5 can only be picked by a majority vote.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
@@ -64,3 +64,8 @@ This mode has 2 wolves, and everyone else is amnesiac. The default role is culti
 **Players:** 8 - 24  
 **Frequency:** 0  
 In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Monster and mad scientist also join in at 12p and 18p respectively.
+
+## Random
+**Players:** 8 - 24  
+**Frequency:** 0
+True to its name, Random generates a random roleset and provides everyone with a role. In this mode, there are no normal villagers or cultists (if you are villager you must be either vengeful ghost, village elder, or time lord). The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf
