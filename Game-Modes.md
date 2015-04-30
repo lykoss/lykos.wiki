@@ -68,4 +68,5 @@ In this game mode, the default role is matchmaker, and there are only two wolves
 ## Random
 **Players:** 8 - 24  
 **Frequency:** 0  
-True to its name, Random generates a random roleset and provides everyone with a role. In this mode, there are no normal villagers or cultists, although vengeful ghosts, village elders and time lords will still be told they are a villager. The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf.
+True to its name, Random generates a random roleset and provides everyone with a role. In this mode, there are no normal villagers or cultists, although vengeful ghosts, village elders and time lords will still be told they are a villager. The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf. A certain random percentage of players may get the gunner or assassin template in addition to their normal role. This game mode also turns off role reveal, so that you never know who was what role throughout the entire game.
+Other random setting changes in this game mode are that: mad scientist selects a new target when one target dies (skipping the dead player), lovers can win with the fool, alpha wolf bite victim turns in 2 nights instead of 3, and that any role (including wolves) can be gunner / assassin and have two bullets.
