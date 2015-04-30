@@ -212,7 +212,7 @@ Templates are additional roles that are added on top of the role a player is ass
 
 ## Cursed Villager
 
-A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, wolves, werecrows, wolf cubs, mad scientists, monsters, and fools may never be cursed.
+A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, augurs, wolves, alpha wolves, werecrows, wolf cubs, mad scientists, monsters, jesters, and fools may never be cursed.
 
 ## Gunner
 
