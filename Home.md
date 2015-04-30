@@ -14,7 +14,7 @@ The seer may see someone at night by using `see <nick>` in PM. They are told the
 
 ## Oracle
 
-The oracle may see someone at night by using `see <nick>` in PM. They are told whether or not the chosen player is wolf. Be wary though, for cursed villagers and mad scientists appear as wolves, and almost every other role will appear as a regular villager!
+The oracle may see someone at night by using `see <nick>` in PM. They are told whether or not the chosen player is a wolf. Be wary though, for cursed villagers and mad scientists appear as wolves, and almost every other role will appear as a regular villager!
 
 ## Village Drunk
 

@@ -40,7 +40,7 @@ This game mode has the new roles alpha wolf and doctor. Be careful who you trust
 ## Noreveal
 **Players:** 4 - 21  
 **Frequency:** 2 (3%)  
-In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Clone also appears at 15p
+In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Clone also appears at 15p.
 ***
 
 The following game modes can only be picked if at least half (>=50%) of the players vote for it. If the vote is split 50/50 then one of the two game modes will be randomly chosen.
