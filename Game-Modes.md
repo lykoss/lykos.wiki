@@ -28,9 +28,9 @@ The classic ##werewolf game mode from before all the new modes. It looks exactly
 This game mode is centered around lycans. There aren't many wolves (2 at 10p and traitors at 8p/15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. This game mode also has a clone at 9p and a second clone at 17p.
 
 ## Aleatoire
-**Players:** 4 - 24  
+**Players:** 8 - 24  
 **Frequency:** 4 (7%)  
-This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (4/20), protection (8/20), silence (2/20), desperation (1/20), pestilence (1/20), or retribution (4/20). Also gunner always turns into sharpshooter at 10p. There is a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p.
+This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (20%), protection (40%), silence (10%), desperation (5%), pestilence (5%), or retribution (20%). At 10p there is always a sharpshooter, never a regular gunner. There is also a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p.
 
 ## Alpha
 **Players:** 7 - 24  
