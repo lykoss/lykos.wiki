@@ -2,7 +2,7 @@ _This page is intended for developers, and contains technical content. Understan
 
 Lykos contains an events system, which allows for hooking code into existing methods easily and without making messy-looking functions. This system is modeled after javascript events, and uses much of the same nomenclature. This page gives an overview of the events API, and afterwards an alphabetical listing of all currently-defined events in lykos.
 
-The events API may be found in the src.events module, the recommended import line is `from src import events` followed by `Event = events.event` for a convenient shortcut. The examples below will assume that these two lines are used.
+The events API may be found in the src.events module, the recommended import line is `from src import events` followed by `Event = events.Event` for a convenient shortcut. The examples below will assume that these two lines are used.
 
 #### `events.add_listener(event, callback, priority = 5)`
 The `events.add_listener` method will register `callback` to fire off whenever an event of name `event` is dispatched. The `callback` function will always be given at least one parameters: the `Event` object (as defined below) that was constructed for the current event. The `priority` parameter may be used to order event listeners -- lower numbers are run before higher numbers. The default is usually fine unless you know you need to execute first or last. This function is a no-op if passed in an `event`, `callback`, and `priority` that it has previously registered.
