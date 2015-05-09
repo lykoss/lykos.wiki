@@ -41,6 +41,14 @@ This game mode has the new roles alpha wolf and doctor. Be careful who you trust
 **Players:** 4 - 21  
 **Frequency:** 2 (3%)  
 In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Clone also appears at 15p.
+
+## Evilvillage
+**Players:** 6-18  
+**Frequency:** 1 (HELP ALL OF THE PERCENTS ABOVE ARE WRONG NOW)  
+The majority of the people in this mode are followers of an evil cult and are trying to take over the village in collaboration with the wolf (2 wolves at 15p). A few stalwart villagers are all that stands in their way, namely an oracle and a hunter at 6p, bolstered by a guardian angel at 10p. At 10p as well, the wolf gains a minion to assist him with his dirty deeds but a fool also tagged along and is trying to put a wrench in the cult's plot. At 15p, the oracle graduates into a seer and the village gains a shaman and a villager.
+
+Win conditions are modified. For wolves and cultists to win, they must kill _every_ village-side person (including the regular villager at 15p). For the villagers to win, they must simply kill the wolf. The fool wins as per normal by being lynched.
+
 ***
 
 The following game modes can only be picked if at least half (>=50%) of the players vote for it. If the vote is split 50/50 then one of the two game modes will be randomly chosen.
