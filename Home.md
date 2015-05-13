@@ -186,7 +186,7 @@ The amnesiac forgot who they are, and need to wait until night 3 before they rem
 
 ## Clone
 
-During the first night, the clone chooses someone to copy by using `clone <nick>` in PM. If their target dies for any reason, the clone turns into any roles and templates that target has, and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle. If a clone forgets to pick a target on night one, it will pick a random target for them automatically.
+During the first night, the clone chooses someone to copy by using `clone <nick>` in PM. If their target dies for any reason, the clone turns into the target's role (but NOT templates) and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle. If a clone forgets to pick a target on night one, it will pick a random target for them automatically.
 
 ## Crazed Shaman
 
