@@ -26,7 +26,7 @@ Pings you when there are at least 7 players joined.
 !pingif 7 ping
 ```
 
-**This option is deprecated, as `!ping` is going to be removed in the near future. Please see [1] for details.**
+**This option is deprecated, as `!ping` is going to be removed in the near future. Please see [this issue][1] for details.**
 
 Adds you to the `!ping` list when there are at least 7 players joined. This is only useful if you set `!away`, as otherwise you would be on the list anyway.
 
@@ -36,7 +36,7 @@ Adds you to the `!ping` list when there are at least 7 players joined. This is o
 !pingif 7 always
 ```
 
-**This option is deprecated, as `!ping` is going to be removed in the near future. Please see [1] for details.**
+**This option is deprecated, as `!ping` is going to be removed in the near future. Please see [this issue][1] for details.**
 
 Combines the above two options.
 
