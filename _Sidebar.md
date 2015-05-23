@@ -1,11 +1,11 @@
-For Players
- * [[Roles|Home]]
- * [[Game Modes]]
- * [[Pingif]]
+**For players**
+* [[Roles|Home]]
+* [[Game modes]]
+* [[Pingif]]
 
-For Bot Operators
- * [[Configuration]]
- * [[Adding game modes]]
+**For bot operators**
+* [[Configuration]]
+* [[Adding game modes]]
 
-For Developers
- * [[Events]]
+**For developers**
+* [[Events]]
