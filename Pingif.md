@@ -9,7 +9,7 @@ In order to avoid flooding the channel, the bot will wait 10 seconds after the l
 # Usage
 
 ```
-!pingif [number of players>][mode]
+!pingif [number of players] [mode]
 ```
 
 ## Examples
