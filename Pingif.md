@@ -44,6 +44,7 @@ Combines the above two options.
 
 ```
 !pingif 0
+!pingif never
 ```
 
 Removes your ping preferences. (This has no effect on your `!away` status.)
