@@ -142,6 +142,10 @@ The werecrow can kill a target just like the wolves, however they can also trans
 
 The wolf cub has no inherent powers, but if they die for any reason other than idling out/quitting, the wolves will become angry and will be able to kill two targets the following night. They can do so by using `kill <nick1> [and] <nick2>` in PM. Should all of the wolves and werecrows die, all wolf cubs will immediately turn into wolves, this happens before traitors turn. Wolf cubs are seen as wolf by the seer and oracle and always die if shot by the gunner. Wolf cubs have access to wolf chat - all PMs sent to the bot by wolf cubs are sent to every other role with wolf chat access.
 
+## Werekitten
+
+The werekitten is the cutest role of them all. Despite being on the wolf team, their cuteness means they are still seen as villager by the seer and oracle. Other roles like detective and augur still see through the disguise. Gunners and sharpshooters will always miss when trying to shoot the werekitten. The werekitten can still kill at night with the wolves, and also kills any visiting harlots.
+
 ## Alpha Wolf
 
 The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite <nick>` command in PM. This special bite command will turn the wolves' target into a wolf after 3 nights instead of killing them. This means nobody will die that night (unless the wolves are angry and get two kills, in which case you will bite someone and the other will be killed as per usual) -- note that either way you will only ever bite someone that the wolves have collectively targeted using kill.
@@ -167,6 +171,10 @@ Each night, the hag can hex someone by using `hex <nick>` in PM. A hexed player 
 ## Sorcerer
 
 Each night, the sorcerer can observe another player to determine if they are a seer, oracle, or augur by using `observe <nick>` in PM. Unlike the werecrow, the sorcerer is given the results of the observation instantly and can correctly determine seers/oracles/augurs even if they did not use their powers that night. Sorcerers are seen as villagers by the seer and oracle. Sorcerers have access to wolf chat - all PMs sent to the bot by sorcerers are sent to every other role with wolf chat access.
+
+## Warlock
+
+The warlock is a wolf aligned role that is part of wolf chat, and can curse one player each night. The curse lasts for the rest of the game. Use `curse <nick>` to curse someone. It takes effect immediately, which means seer and oracle can see that person as wolf the same night. You can instead do nothing by cursing yourself.
 
 # Neutral
 
@@ -210,7 +218,7 @@ Templates are additional roles that are added on top of the role a player is ass
 
 ## Cursed Villager
 
-A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, wolves, alpha wolves, werecrows, wolf cubs, mad scientists, monsters, jesters, and fools may never be cursed.
+A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, wolves, alpha wolves, werecrows, wolf cubs, mad scientists, monsters, jesters, and fools may never be cursed. The warlock is a special wolf aligned role that can also give people this role every night.
 
 ## Gunner
 
