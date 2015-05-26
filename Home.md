@@ -174,7 +174,7 @@ Each night, the sorcerer can observe another player to determine if they are a s
 
 ## Warlock
 
-The warlock is a wolf aligned role that is part of wolf chat, and can curse one player each night. The curse lasts for the rest of the game. Use `curse <nick>` to curse someone. It takes effect immediately, which means seer and oracle can see that person as wolf the same night. You can instead do nothing by cursing yourself.
+The warlock is a wolf aligned role that is part of wolf chat, and can curse one player each night. The curse lasts for the rest of the game. Use `curse <nick>` to curse someone. It takes effect immediately, which means seer and oracle can see that person as wolf the same night. They can pass by selecting themselves.
 
 # Neutral
 
