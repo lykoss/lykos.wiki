@@ -212,6 +212,10 @@ The jester attempts to get the village to lynch them during the day. If the jest
 
 The monster wins instead of the normal winners if they survive until the end of the game (fool winning takes precedence over monster winning).  The monster cannot be killed by the wolves, and is seen as a wolf by the seer and oracle.
 
+## Piper
+
+Years after being banned from the village, the piper comes back under another identity. To exert revenge, they use their magical pipe to charm two players, every night. The players are aware that they were charmed, as well as who else was charmed. Charmed players keep all their powers, however. The piper wins as soon as all other living players are charmed. The villagers and wolves must work together to get the piper before they can charm everyone! If the piper successfully charms everyone, they win instead of the normal winners. They can also steal the monster's win, if applicable.
+
 # Templates
 
 Templates are additional roles that are added on top of the role a player is assigned to. Each player has exactly one role, but they may have zero or more templates in addition to it.
