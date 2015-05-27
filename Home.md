@@ -214,7 +214,7 @@ The monster wins instead of the normal winners if they survive until the end of 
 
 ## Piper
 
-The piper is a win stealer, similar to monster. They use their magical pipe to charm two players, every night, with the command `charm <nick> [and] <nick2>`. The two players are aware that they were charmed, as well as who else was charmed. The other charmed players also get an updated list of everyone who has been charmed. The piper cannot charm themselves, so anyone in this list might be the piper. Charmed players keep all their powers, being charmed does not affect your role in any way. The piper wins as soon as all other living players are charmed, if piper is still alive. If the game ends before all players are charmed, and the piper is still alive, the piper will not win. The villagers and wolves must work together to get the piper before they can charm everyone! If the piper successfully charms everyone, they win instead of the normal winners (similar to monster). They can also steal the monster's win, if applicable.
+The piper attempts to charm all other players. They can charm two players each night using `charm <nick1> and <nick2>` in PM. Charmed players are told who all of the other charmed players are, but not who the piper is. If the piper survives and manages to charm every other alive player, they win. If the piper would win at the same time as another team (village, wolves, monsters), the piper takes precedence. Lovers of the piper win with them, however other lovers do not.
 
 # Templates
 
