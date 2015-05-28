@@ -214,7 +214,7 @@ The monster wins instead of the normal winners if they survive until the end of 
 
 ## Piper
 
-The piper attempts to charm all other players. They can charm two players each night using `charm <nick1> [and] <nick2>` in PM. Charmed players are told who all of the other charmed players are, but not who the piper is. If the piper survives and manages to charm every other alive player, they win. If the piper would win at the same time as another team (village, wolves, monsters), the piper takes precedence. Lovers of the piper win with them, however other lovers do not. Charmed players keep their original role and do not gain any additional powers by being charmed. Additionally, charmed players do not win if the piper wins.
+The piper attempts to charm all other players. They can charm two players each night using `charm <nick1> [and] <nick2>` in PM. Charmed players are told who all of the other charmed players are, but not who the piper is. If the piper survives until daytime and manages to charm every other alive player, they win. If the piper would win at the same time as another team (village, wolves, monsters), the piper takes precedence. Lovers of the piper win with them, however other lovers do not. Charmed players keep their original role and do not gain any additional powers by being charmed. Additionally, charmed players do not win if the piper wins.
 
 # Templates
 
