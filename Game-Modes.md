@@ -69,16 +69,6 @@ In this game mode, players will rapidly die in chains with almost no way to prev
 **Frequency:** 0<br />
 Named after drunk gunners, this mode features many gunners (virtually all the non-wolves) and drunks. There are up to 5 drunks and 9 gunners at 16p. Gun chances for non-drunks have been modified so that most are headshots and wolves only either headshot or miss. Hag appears at 12p to hex possible gunners. Default day and night time is shortened in this mode.
 
-## Amnesia
-**Players:** 10 - 24<br />
-**Frequency:** 0<br />
-This mode has 2 wolves, and everyone else is amnesiac. The default role is cultist to prevent amnesiacs from simply voting the wolves and winning then. Night 3, players will receive a random role. It may be a wolf role in wolf chat, or it could be any powerful safe role. Lots of chaos is normal.
-
-## Valentines
-**Players:** 8 - 24<br />
-**Frequency:** 0<br />
-In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Monster and mad scientist also join in at 12p and 18p respectively.
-
 ## Random
 **Players:** 8 - 24<br />
 **Frequency:** 0<br />
@@ -90,3 +80,11 @@ Other random setting changes include: The mad scientist getting a new target whe
 **Players:** 8 - 16<br />
 **Frequency:** 0<br />
 This game mode is special, in that it has alternate win conditions. They wolves must kill all of the guardians in order to win, just having a majority will not automatically end the game (even if it does mean they control the votes). The villagers still have to lynch all the wolves to win, while also making sure their guardians don't die. The "guardians" are the bodyguards and the guardian angels. The first GA is at 8p, the second at 12p, and the bodyguard appears at 15p. Also featured is werekitten, shaman at 10p, and jester at 13p. Totem chances are slightly modified to include only death, protection, silence, luck, misdirection, and retribution totems.
+
+***
+
+These game modes are disabled, and can not be randomly picked or voted for with !game. An admin must !fgame to them.
+
+## Valentines
+**Players:** 8 - 24<br />
+In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Monster and mad scientist also join in at 12p and 18p respectively.
