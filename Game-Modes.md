@@ -1,4 +1,4 @@
-There are 13 different game modes in lykos. They each have different role sets and some have a few alternate settings also. 8 of the 13 are picked randomly during play, the last 5 can only be picked by a majority vote.
+There are 15 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 10 of the 15 are picked randomly during play, and another 4 can only be picked by a majority vote. One mode, valentines, can only be picked by an admin.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode mode likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
@@ -43,11 +43,17 @@ This game mode has the new roles alpha wolf and doctor. Be careful who you trust
 In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Clone also appears at 15p.
 
 ## Evilvillage
-**Players:** 6-18<br />
+**Players:** 6 - 18<br />
 **Frequency:** 1 (1.72%)<br />
 The majority of the people in this mode are followers of an evil cult and are trying to take over the village in collaboration with the wolf (2 wolves at 15p). A few stalwart villagers are all that stands in their way, namely a hunter at 6p, joined by an oracle at 8p, and further bolstered by a guardian angel at 10p. At 8p, a cursed villager is added to make life more difficult for the oracle and hunter. At 10p, the wolf gains a minion to assist him with his dirty deeds but a fool also tagged along and is trying to put a wrench in the cult's plot. At 15p, the oracle graduates into a seer and the village gains a shaman and a villager.
 
 Win conditions are modified. For wolves and cultists to win, they must kill _every_ village-side person (including the regular villager at 15p). For the villagers to win, they must simply kill the wolf. The fool wins as per normal by being lynched.
+
+## Charming
+**Players:** 5 - 24<br />
+**Frequency:** 1 (133.37%)<br />
+
+This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Werekitten appears at 10p and Warlock at 12p. There is also a vengeful ghost at 11p and a second piper at 18p.
 
 ***
 
@@ -79,3 +85,8 @@ In this game mode, the default role is matchmaker, and there are only two wolves
 True to its name, Random generates a random roleset and provides everyone with a role. There are no normal villagers or cultists, although vengeful ghosts, village elders and time lords will still be told they are a villager. The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf. 
 
 Other random setting changes include: The mad scientist getting a new target when one target dies (skipping the dead player), every role including wolves having the possibility of becoming a gunner or assassin, lovers winning with fool lovers, alpha wolf's bite victims turning in two nights instead of the usual three nights, and role reveal being disabled for the entirety in the game mode.
+
+## Guardian
+**Players:** 8 - 16<br />
+**Frequency:** 0<br />
+This game mode is special, in that it has alternate win conditions. They wolves must kill all of the guardians in order to win, just having a majority will not automatically end the game (even if it does mean they control the votes). The villagers still have to lynch all the wolves to win, while also making sure their guardians don't die. The "guardians" are the bodyguards and the guardian angels. The first GA is at 8p, the second at 12p, and the bodyguard appears at 15p. Also featured is werekitten, shaman at 10p, and jester at 13p. Totem chances are slightly modified to include only death, protection, silence, luck, misdirection, and retribution totems.
