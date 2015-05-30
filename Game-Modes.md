@@ -4,54 +4,54 @@ If nobody uses !game to vote for a game mode, a random one will be picked with t
 
 ## Default
 **Players:** 4 - 24<br />
-**Frequency:** 20 (34.48%)<br />
+**Frequency:** 20 (32.26%)<br />
 The default game mode. This mode has cultist appear at 7p only, and the neutral crazed shaman at 9. Also watch out for lovers at 11p and monster which can steal wins at 16p. This mode is also the most likely to appear out of any game mode.
 
 ## Foolish
 **Players:** 8 - 24<br />
-**Frequency:** 8 (13.79%)<br />
+**Frequency:** 8 (12.90%)<br />
 Be careful with your lynches because fool is always there, trying to steal the win. Seer is also downgraded to an oracle in this game mode, and clone appears at 11p.
 
 ## Mad
 **Players:** 7 - 22<br />
-**Frequency:** 8 (13.79%)<br />
+**Frequency:** 8 (12.90%)<br />
 Mad scientist appears in this game mode, which is a village safe that is seen wolf, and if killed will also kill the players that joined directly before and after them (if they are still alive). Drunk doesn't appear until 10p and harlot at 15p, so mad scientist might sometimes have to claim. Also, cultist appears at 12p and vengeful ghost at 14p. Gunner isn't totally safe in this mode because they can only ever have one bullet.
 
 ## Classic
 **Players:** 4 - 21<br />
-**Frequency:** 4 (6.87%)<br />
+**Frequency:** 4 (6.45%)<br />
 The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still working the same. You also cannot !abstain in this game mode.
 
 ## Lycan
 **Players:** 7 - 21<br />
-**Frequency:** 6 (10.34%)<br />
+**Frequency:** 6 (9.68%)<br />
 This game mode is centered around lycans. There aren't many wolves (2 at 10p and traitors at 8p/15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. This game mode also has a clone at 9p and a second clone at 17p.
 
 ## Aleatoire
 **Players:** 8 - 24<br />
-**Frequency:** 4 (6.87%)<br />
+**Frequency:** 4 (6.45%)<br />
 This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (20%), protection (40%), silence (10%), desperation (5%), pestilence (5%), or retribution (20%). At 10p there is always a sharpshooter, never a regular gunner. There is also a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p.
 
 ## Alpha
 **Players:** 7 - 24<br />
-**Frequency:** 5 (8.62%)<br />
+**Frequency:** 5 (8.06%)<br />
 This game mode has the new roles alpha wolf and doctor. Be careful who you trust, because the alpha wolf may bite one of the safes and turn them into a wolf! Alpha wolf and doctor are at 10p, lycan at 7p, GA at 11p and clone is at 20p. There is also no seer, but an oracle instead.
 
 ## Noreveal
 **Players:** 4 - 21<br />
-**Frequency:** 2 (3.45%)<br />
+**Frequency:** 2 (3.23%)<br />
 In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. Village elder will randomly die with no explanation past 10p, and minion will show up at 12p to serve the wolves. Clone also appears at 15p.
 
 ## Evilvillage
 **Players:** 6 - 18<br />
-**Frequency:** 1 (1.72%)<br />
+**Frequency:** 1 (1.61%)<br />
 The majority of the people in this mode are followers of an evil cult and are trying to take over the village in collaboration with the wolf (2 wolves at 15p). A few stalwart villagers are all that stands in their way, namely a hunter at 6p, joined by an oracle at 8p, and further bolstered by a guardian angel at 10p. At 8p, a cursed villager is added to make life more difficult for the oracle and hunter. At 10p, the wolf gains a minion to assist him with his dirty deeds but a fool also tagged along and is trying to put a wrench in the cult's plot. At 15p, the oracle graduates into a seer and the village gains a shaman and a villager.
 
 Win conditions are modified. For wolves and cultists to win, they must kill _every_ village-side person (including the regular villager at 15p). For the villagers to win, they must simply kill the wolf. The fool wins as per normal by being lynched.
 
 ## Charming
 **Players:** 5 - 24<br />
-**Frequency:** 1 (133.37%)<br />
+**Frequency:** 4 (6.45%)<br />
 
 This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Werekitten appears at 10p and Warlock at 12p. There is also a vengeful ghost at 11p and a second piper at 18p.
 
