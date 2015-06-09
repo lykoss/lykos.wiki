@@ -52,7 +52,7 @@ If the time lord dies through any method other than idling / quitting, the day a
 
 ## Matchmaker
 
-During the first night only, the matchmaker may choose two players to be lovers by using `choose <nick1> [and] <nick2>` in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide.  The matchmaker may choose themselves as one of the lovers. The matchmaker is seen as matchmaker by the seer and villager by the oracle.  The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
+During the first night only, the matchmaker may choose two players to be lovers by using `choose <nick1> [and] <nick2>` in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide.  The matchmaker may choose themselves as one of the lovers. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
 
 ## Mad Scientist
 
@@ -158,7 +158,11 @@ The person who gets bitten knows they are bitten once night ends and are reminde
 
 ## Fallen Angel
 
-The fallen angel is a very rare role, that only appears under specific circumstances. The guardian angel will turn into this role if they are successfully bitten by the alpha wolf. This can only happen in the 'guardian' mode. This corrupted version of the GA can kill like a wolf and will go right through any form of protection (Guardian angel, bodyguard, protection totem, and monster), killing the player being protected anyway. Any guardian angels and bodyguards guarding that player have a 50% chance of dying themselves. All guardian angels are also given the assassin template upon turning into fallen angel.
+The fallen angel is a very rare role, that only appears under specific circumstances. The guardian angel will turn into this role if they are successfully bitten by the alpha wolf. This corrupted version of the GA can kill like a wolf and will go right through any form of protection (Guardian angel, bodyguard, protection totem, and monster), killing the player being protected anyway. All bodyguards guarding that player will die, while any guardian angels have a 50% chance of surviving. All guardian angels are also given the assassin template upon turning into fallen angel.
+
+## Wolf Mystic
+
+The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles like time lord and village elder. They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night. The wolf mystic can kill like any other wolf.
 
 ## Cultist
 
@@ -182,11 +186,7 @@ Each night, the sorcerer can observe another player to determine if they are a s
 
 ## Warlock
 
-The warlock is a wolf aligned role that is part of wolf chat, and can curse one player each night. The curse lasts for the rest of the game. Use `curse <nick>` to curse someone. It takes effect immediately, which means seer and oracle can see that person as wolf the same night. They can pass by selecting themselves.
-
-## Wolf Mystic
-
-The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles like time lord and village elder. They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night.
+The warlock is a wolf aligned role that is part of wolf chat, and can curse one player each night. The curse lasts for the rest of the game. Use `curse <nick>` to curse someone. It takes effect immediately, which means seer and oracle can see that person as wolf the same night. They can pass by selecting themselves. The warlock is seen as a villager by the seer and oracle.
 
 # Neutral
 
@@ -226,7 +226,7 @@ The monster wins instead of the normal winners if they survive until the end of 
 
 ## Piper
 
-The piper attempts to charm all other players. They can charm two players each night using `charm <nick1> [and] <nick2>` in PM. Charmed players are told who all of the other charmed players are, but not who the piper is. If the piper survives until daytime and manages to charm every other alive player, they win. If the piper would win at the same time as another team (village, wolves, monsters), the piper takes precedence. Lovers of the piper win with them, however other lovers do not. Charmed players keep their original role and do not gain any additional powers by being charmed. Additionally, charmed players do not win if the piper wins.
+The piper attempts to charm all other players. They can charm two players each night using `charm <nick1> [and] <nick2>` in PM. Charmed players are told who all of the other charmed players are, but not who the piper is. If the piper survives until daytime and manages to charm every other alive player, they win. If the piper would win at the same time as another team (village, wolves, monsters), the piper takes precedence. Lovers of the piper win with them, however other lovers do not. Charmed players keep their original role and do not gain any additional powers by being charmed. Additionally, charmed players do not win if the piper wins. The piper is seen as a villager by the seer and oracle.
 
 # Templates
 
