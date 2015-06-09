@@ -42,10 +42,6 @@ The augur is able to determine what side a player is on by using `see <nick>` in
 
 The mystic is told how many members are on the wolf team each night. This includes every role listed in the Wolf Team section. They are told the information immediately when night starts and cannot get updated info when wolf team members die, until the next night.
 
-## Village Elder
-
-The village elder has no inherent special powers. Due to their age, they will automatically die on night `(number of wolves, werecrows, and wolf cubs still in the game) + 1`. The village elder is seen as a villager by the seer and oracle. The village elder is a hidden role, meaning that not even the player who is the village elder knows their own role until they die or the detective IDs them.
-
 ## Time Lord
 
 If the time lord dies through any method other than idling / quitting, the day and night timers are reduced significantly. Day drops to 90 seconds total, and night 60 seconds. The time lord is seen as a villager by the seer and oracle. The time lord is a hidden role, meaning that not even the player who is the time lord knows their own role until they die or the detective IDs them.
@@ -84,7 +80,7 @@ If the person with the desperation totem is lynched during the day, the last per
 
 ### Protection Totem (S, CS)
 
-The person with the protection is protected against any external form of death (such as wolves, hunter, assassins, vengeful ghosts, or death totems). Events that would cause them to automatically die, such as the village elder and lovers, are not protected against. Protection totems (or any other type of protection), and death totems (any other type of kill) will stack and may cancel each other out. 
+The person with the protection is protected against any external form of death (such as wolves, hunter, assassins, vengeful ghosts, or death totems). Lover suicide is not protected against. Protection totems (or any other type of protection), and death totems (any other type of kill) will stack and may cancel each other out. 
 
 ### Impatience Totem (S, CS)
 
@@ -162,7 +158,7 @@ The fallen angel is a very rare role, that only appears under specific circumsta
 
 ## Wolf Mystic
 
-The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles like time lord and village elder. They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night. The wolf mystic can kill like any other wolf.
+The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles (time lord). They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night. The wolf mystic can kill like any other wolf.
 
 ## Cultist
 
