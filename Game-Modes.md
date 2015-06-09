@@ -72,7 +72,7 @@ Named after drunk gunners, this mode features many gunners (virtually all the no
 ## Random
 **Players:** 8 - 24<br />
 **Frequency:** 0<br />
-True to its name, Random generates a random roleset and provides everyone with a role. There are no normal villagers or cultists, although vengeful ghosts, village elders and time lords will still be told they are a villager. The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf. 
+True to its name, Random generates a random roleset and provides everyone with a role. There are no normal villagers or cultists, although vengeful ghosts and time lords will still be told they are a villager. The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf. 
 
 Other random setting changes include: The mad scientist getting a new target when one target dies (skipping the dead player), every role including wolves having the possibility of becoming a gunner or assassin, lovers winning with fool lovers, alpha wolf's bite victims turning in two nights instead of the usual three nights, and role reveal being disabled for the entirety in the game mode.
 
