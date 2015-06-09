@@ -38,6 +38,10 @@ The detective is able to identify someone during the day by using `id <nick>` in
 
 The augur is able to determine what side a player is on by using `see <nick>` in PM at night. Similar to the detective, their true side at the current time is revealed with 100% accuracy. A blue aura indicates the player is on the village team, a red aura indicates wolf team (including cultists and minions), and a grey aura indicates a true neutral role (fool, crazed shaman, jester, monster, etc.). Be wary about trusting blues though, as lycans will show as blue before they turn and lovers with wolf partners may have ulterior motives...
 
+## Mystic
+
+The mystic is told how many members are on the wolf team each night. This includes every role listed in the Wolf Team section. They are told the information immediately when night starts and cannot get updated info when wolf team members die, until the next night.
+
 ## Village Elder
 
 The village elder has no inherent special powers. Due to their age, they will automatically die on night `(number of wolves, werecrows, and wolf cubs still in the game) + 1`. The village elder is seen as a villager by the seer and oracle. The village elder is a hidden role, meaning that not even the player who is the village elder knows their own role until they die or the detective IDs them.
@@ -179,6 +183,10 @@ Each night, the sorcerer can observe another player to determine if they are a s
 ## Warlock
 
 The warlock is a wolf aligned role that is part of wolf chat, and can curse one player each night. The curse lasts for the rest of the game. Use `curse <nick>` to curse someone. It takes effect immediately, which means seer and oracle can see that person as wolf the same night. They can pass by selecting themselves.
+
+## Wolf Mystic
+
+The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles like time lord and village elder. They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night.
 
 # Neutral
 
