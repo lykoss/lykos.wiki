@@ -64,7 +64,7 @@ Each night, the shaman is given a random totem to distribute. They are told whic
 
 ### Death Totem (S, CS)
 
-Whoever is given the death totem will automatically die the following day. A harlot visiting the recipient of the death totem does not die, although a harlot receiving one will die regardless of whether or not they visit.
+Whoever is given the death totem will automatically die the following day. A harlot visiting the recipient of the death totem does not die, although a harlot receiving one will die regardless of whether or not they visit. Death totems (or any other type of kill), and protection totems (or any other type of protection) will stack and may cancel each other out. 
 
 ### Revealing Totem (S, CS)
 
@@ -80,7 +80,7 @@ If the person with the desperation totem is lynched during the day, the last per
 
 ### Protection Totem (S, CS)
 
-The person with the protection totem cannot die via external means (such as wolves, hunter, assassins, and vengeful ghosts) except for death totems the night they are given the totem. Death totems will still kill someone given a protection totem. Additionally, events that would cause them to automatically die, such as the village elder and lovers, are not protected against.
+The person with the protection is protected against any external form of death (such as wolves, hunter, assassins, vengeful ghosts, or death totems). Events that would cause them to automatically die, such as the village elder and lovers, are not protected against. Protection totems (or any other type of protection), and death totems (any other type of kill) will stack and may cancel each other out. 
 
 ### Impatience Totem (S, CS)
 
@@ -151,6 +151,10 @@ The werekitten is the cutest role of them all. Despite being on the wolf team, t
 The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite <nick>` command in PM. This special bite command will turn the wolves' target into a wolf after 3 nights instead of killing them. This means nobody will die that night (unless the wolves are angry and get two kills, in which case you will bite someone and the other will be killed as per usual) -- note that either way you will only ever bite someone that the wolves have collectively targeted using kill.
 
 The person who gets bitten knows they are bitten once night ends and are reminded every night, so they can change strategies accordingly. One night will be deducted from the bite timer for each wolf that dies during the transition period, meaning that bitten people may turn into wolves sooner than 3 nights. Once they turn, !stats will still show the roles as if they never turned, meaning nobody knows who it was. Lycans turn immediately when night ends upon being bitten, and people immunized by the doctor are killed instead of being bitten. In either of those cases, you can bite again on a subsequent night provided another wolf dies during the next day.
+
+## Fallen Angel
+
+The fallen angel is a very rare role, that only appears under specific circumstances. The guardian angel will turn into this role if they are successfully bitten by the alpha wolf. This can only happen in the 'guardian' mode. This corrupted version of the GA can kill like a wolf and will go right through any form of protection (Guardian angel, bodyguard, protection totem, and monster), killing the player being protected anyway. Any guardian angels and bodyguards guarding that player have a 50% chance of dying themselves. All guardian angels are also given the assassin template upon turning into fallen angel.
 
 ## Cultist
 
