@@ -81,6 +81,8 @@ Other random setting changes include: The mad scientist getting a new target whe
 **Frequency:** 0<br />
 This game mode is special, in that it has alternate win conditions. They wolves must kill all of the guardians in order to win, just having a majority will not automatically end the game (even if it does mean they control the votes). The villagers still have to lynch all the wolves to win, while also making sure their guardians don't die. The "guardians" are the bodyguards and the guardian angels. The first GA is at 8p, the second at 12p, and the bodyguard appears at 15p. Also featured is werekitten, shaman at 10p, and jester at 13p. Totem chances are slightly modified to include only death, protection, silence, luck, misdirection, and retribution totems.
 
+Win conditions for modified. For village to win, they must kill every wolf _while_ having at least one guardian alive. For wolves to win, they must kill every guardian as well as hold the majority. Jester wins as normal. If all guardians and all wolves die, nobody wins except possibly jester. Similarly, if the wolves kill all non-guardian villagers (including jester), leaving only wolves and guardians alive, nobody wins except possibly jester.
+
 ***
 
 These game modes are disabled, and can not be randomly picked or voted for with !game. An admin must !fgame to them.
