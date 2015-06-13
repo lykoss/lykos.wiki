@@ -83,10 +83,6 @@ This game mode is special, in that it has alternate win conditions. They wolves 
 
 Win conditions are modified. For village to win, they must kill every wolf _while_ having at least one guardian alive. For wolves to win, they must kill every guardian as well as hold the majority. Jester wins as normal. If all guardians and all wolves die, nobody wins (except possibly jester). Similarly, if the wolves kill all non-guardian villagers, leaving only wolves and guardians alive, nobody wins (except possibly jester).
 
-***
-
-These game modes are disabled, and can not be randomly picked or voted for with !game. An admin must !fgame to them.
-
 ## Valentines
 **Players:** 8 - 24<br />
 In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Monster and mad scientist also join in at 12p and 18p respectively.
