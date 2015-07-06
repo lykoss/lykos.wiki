@@ -22,9 +22,6 @@ Forces the gamemode to be selected and disables voting on game modes by players.
 
 This command is only enabled for debug mode unless it is added to ALLOWED_NORMAL_MODE_COMMANDS in botconfig.py.
 
-### !fghost
-Gives you voice (+v) on the main channel.
-
 ### !fgoat \<phrase\>
 Causes a goat to wander by and violently kick or headbutt the phrase passed in. This gets around any restrictions on !goat in that it can be used an unlimited number of times at any point (not just during day).
 
@@ -77,9 +74,6 @@ Stops any game currently in progress. The game will not count towards any statis
 
 ### !fsync
 Forces the bot to sync up channel modes with what it currently expects, useful if a game is running during netsplits and the servers mess up the modes. It will cause the bot to voice all alive players, devoice everyone else, and set +m if a game is running or -m if a game is not running.
-
-### !funghost
-Removes voice (-v) from you on the main channel.
 
 ### !fwait \<time\>
 Adds or removes a number of seconds from the wait time.
