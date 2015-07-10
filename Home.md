@@ -198,7 +198,7 @@ If the vengeful ghost dies for any reason other than idling out/quitting, they s
 
 ## Amnesiac
 
-The amnesiac forgot who they are, and need to wait until night 3 before they remember what their actual role is. An amnesiac cannot use their special powers until they remember their role. While still forgetful, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default).  Once they remember their role they join the appropriate team and all rules of their normal role apply. The seer, oracle, augur, detective, and sorcerer are able to correctly identify the amnesiac's real role, even while they still do not remember.
+The amnesiac forgot who they are, and need to wait until night 3 before they remember what their actual role is. An amnesiac cannot use their special powers until they remember their role. While still forgetful, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default).  Once they remember their role they join the appropriate team and all rules of their normal role apply. The augur, detective, and sorcerer are able to correctly identify the amnesiac's real role, even while they still do not remember.
 
 ## Clone
 
