@@ -48,7 +48,7 @@ If the time lord dies through any method other than idling / quitting, the day a
 
 ## Matchmaker
 
-During the first night only, the matchmaker may choose two players to be lovers by using `choose <nick1> [and] <nick2>` in PM. The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide.  The matchmaker may choose themselves as one of the lovers. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
+During the first night only, the matchmaker may choose two players to be lovers by using `choose <nick1> [and] <nick2>` in PM. If they do not choose anyone, the lovers will be randomly chosen and the matchmaker will not be told who they are. (However, they will still know if they matched themselves to someone.) The lovers are informed about their love to the other player, but not about their lover's role. If one lover dies for any in-game reason (not idling/quitting), the other cannot bear the loss and commits suicide. The matchmaker may choose themselves as one of the lovers. The lover's goal is to survive together with their lover, but they don't form a third team in the game. When the lovers survive the game, this counts as individual win for both lovers.
 
 ## Mad Scientist
 
@@ -60,7 +60,7 @@ Once per game at night, the hunter may kill someone by using `kill <nick>` in PM
 
 ## Shaman
 
-Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use "give \<nick\>" to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans and (CS) if they are available to crazed shamans.
+Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use "give \<nick\>" to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans and (CS) if they are available to crazed shamans.
 
 ### Death Totem (S, CS)
 
