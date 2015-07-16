@@ -53,7 +53,7 @@ Win conditions are modified. For wolves and cultists to win, they must kill _eve
 **Players:** 5 - 24<br />
 **Frequency:** 4 (6.45%)<br />
 
-This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Werekitten appears at 10p and Warlock at 12p. There is also a werekitten at 10p, vengeful ghost at 11p, and warlock at 12p.
+This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Werekitten appears at 10p and Warlock at 12p. There is also a vengeful ghost at 11p and a mayor at 14p.
 
 ***
 
