@@ -192,6 +192,10 @@ Neutral roles have their own win conditions. Some of them may start on one side 
 
 Lycans have no inherent powers, and begin the game on the village team.  However, if a lycan is targeted by the wolves at night, they turn into a wolf instead of dying (thus joining the wolf team). Lycans will revert to being villagers if given an immunization by the doctor, they will also turn immediately if bitten by alpha wolf. Lycans are seen as villagers by the seer and oracle.
 
+## Turncoat
+
+The turncoat is able to switch between the village and wolf side at will during the game. They can do this by using `side villagers` or `side wolves` at night in pm. They can also use `pass` if they decide not to change sides that night. They are only able to change sides if they haven't the night before, though. Turncoat starts on neither team, and must pick a side by the time the game ends or else they won't win.
+
 ## Vengeful Ghost
 
 If the vengeful ghost dies for any reason other than idling out/quitting, they swear revenge on the team that killed them. While alive, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default).  Once they die, they join the team opposite of the one they swore revenge on. Each night after they die, they must kill someone on the team they swore revenge on; a list of players on that team is presented to them and they must kill one of them by using `kill <nick>` in PM. If they do not select a target before night ends, one will be selected at random.  The vengeful ghost is seen as a villager by the seer and oracle.  The vengeful ghost is a hidden role, meaning that not even the player who is the vengeful ghost knows their own role until they die or the detective IDs them.
