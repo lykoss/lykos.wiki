@@ -56,11 +56,11 @@ If the mad scientist dies for any reason other than idling out or quitting, they
 
 ## Hunter
 
-Once per game at night, the hunter may kill someone by using `kill <nick>` in PM. They may choose not to kill anyone during a particular night by using "pass" in PM instead.
+Once per game at night, the hunter may kill someone by using `kill <nick>` in PM. They may choose not to kill anyone during a particular night by using `pass` in PM instead.
 
 ## Shaman
 
-Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use "give \<nick\>" to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans and (CS) if they are available to crazed shamans.
+Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans and (CS) if they are available to crazed shamans.
 
 ### Death Totem (S, CS)
 
@@ -132,7 +132,7 @@ The wolf team wins when the number of players with wolf chat access equal or out
 
 ## Wolf
 
-The wolf is able to kill a target each night by using `kill <nick>` in PM. All of the wolves must collectively agree on a target. The wolf can retract their kill by using "retract" in PM. Wolves always die if shot by the gunner. Wolves have access to wolf chat - all PMs sent to the bot by wolves are sent to every other role with wolf chat access.
+The wolf is able to kill a target each night by using `kill <nick>` in PM. All of the wolves must collectively agree on a target. The wolf can retract their kill by using `retract` in PM. Wolves always die if shot by the gunner. Wolves have access to wolf chat - all PMs sent to the bot by wolves are sent to every other role with wolf chat access.
 
 ## Werecrow
 
