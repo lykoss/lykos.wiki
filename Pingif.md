@@ -1,4 +1,4 @@
-> **Notice:** On 2015-05-27, after 1 week of deprecation notice, the `!ping` command has been removed. This means `!pingif`'s related options have been removed too. See also: [issue #137][1]
+> **Notice:** On May 27, 2015, after 1 week of deprecation notice, the `!ping` command has been removed. This means `!pingif`'s related options have been removed too. See also: [issue #137][1]
 
 The `!pingif` command makes the bot ping you when a certain number of players is reached. It will not ping you if you are `/away`.
 
