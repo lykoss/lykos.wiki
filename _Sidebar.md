@@ -2,6 +2,7 @@
 * [[Roles|Home]]
 * [[Game modes]]
 * [[Pingif]]
+* [[Lore]]
 
 **For bot operators**
 * [[Configuration]]
