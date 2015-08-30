@@ -2,6 +2,8 @@
 
 In the north of Germany, far away from any and all civilized population, there exists a small village with name unknown. The village is by no means common, as some of the citizens have developed paranormal powers over time. A strange, unexplained mutation has happened within the hamlet. The villagers have observed strange silhouettes roaming the place at night. For those foreign with the village's various personalities, everyone will be described here.
 
+_Note: This wiki page is a community effort and is under constant revision. If you don't like something or think some other lore fits the role better, feel free to edit it!_
+
 ## Villager
 
 Not everyone underwent a mutation in their physical form, nor did every citizen get paranormal senses. While they may have their importance, they're usually laid back to the back row, while the rest handle the more serious matters. It is most notably unknown at first sight whether someone is special or simply a mere villager.
