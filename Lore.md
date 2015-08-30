@@ -1,6 +1,6 @@
 # The origins of all roles
 
-In the north of Germany, far away from any and all civilized population, there exists a small village with name unknown. The village is by no means common, as some of the citizens have developped paranormal powers over time. A strange, unexplained mutation has happened within the hamlet. The villagers have observed strange silouettes roaming the place at night. For those foreign with the village's various personalities, everyone will be described here.
+In the north of Germany, far away from any and all civilized population, there exists a small village with name unknown. The village is by no means common, as some of the citizens have developed paranormal powers over time. A strange, unexplained mutation has happened within the hamlet. The villagers have observed strange silhouettes roaming the place at night. For those foreign with the village's various personalities, everyone will be described here.
 
 ## Villager
 
@@ -32,7 +32,7 @@ This townsperson doesn't have any paranormal senses, nor can he morph into anyth
 
 ## Detective
 
-Akin to the bodyguard, this person has no particular power. To compensate for this, they developped a powerful insight and knowledge of their peer, which lets them analyze the behaviour of some people, and out them as the village's enemies. They can always know what someone is, without even needing the help of higher spirits or the like. It usually takes them an entire day to out someone, but it's always fully accurate. Sometimes, while they're investigating for someone, they might drop a paper, and some foes might be able to pick it up, noticing who's the detective.
+Akin to the bodyguard, this person has no particular power. To compensate for this, they developed a powerful insight and knowledge of their peer, which lets them analyze the behaviour of some people, and out them as the village's enemies. They can always know what someone is, without even needing the help of higher spirits or the like. It usually takes them an entire day to out someone, but it's always fully accurate. Sometimes, while they're investigating for someone, they might drop a paper, and some foes might be able to pick it up, noticing who's the detective.
 
 ## Augur
 
@@ -64,11 +64,11 @@ An old, wise person coming from a place unknown. They carry what they call totem
 
 ## Doctor
 
-To counter the threat of lycanthropes, and the possibility of slowly morphing into a lycanthrope without one's consent, this person has developped a powerful counter-measure. They have a small number of shots left, and they wish to use them properly. Carrying them around unbeknownst to most, they can sometimes take a lone person and administrate them a shot. This will ensure the person will die, rather than turning into a cursed foe. They have to be careful, for this might have the opposite effect...
+To counter the threat of lycanthropes, and the possibility of slowly morphing into a lycanthrope without one's consent, this person has developed a powerful counter-measure. They have a small number of shots left, and they wish to use them properly. Carrying them around unbeknownst to most, they can sometimes take a lone person and administrate them a shot. This will ensure the person will die, rather than turning into a cursed foe. They have to be careful, for this might have the opposite effect...
 
 ## Wolf
 
-One of the strange mutations that happened within the village, the werewolves are often too numerous for the village's good, and use that to their advantage. The wolves attempt to conquer the village by incapaciting the more potent villagers. When some other townsfolks started developping powers that could counteract the wolves, those had to find a way to merge into the villagers. That's when the villagers became even more wary of their enemies, who could be hidden in plain sight, right in the middle of the town...
+One of the strange mutations that happened within the village, the werewolves are often too numerous for the village's good, and use that to their advantage. The wolves attempt to conquer the village by incapaciting the more potent villagers. When some other townsfolks started developing powers that could counteract the wolves, those had to find a way to merge into the villagers. That's when the villagers became even more wary of their enemies, who could be hidden in plain sight, right in the middle of the town...
 
 ## Werecrow
 
@@ -84,7 +84,7 @@ Another strange mutation that occurred within the village, a cat got turned into
 
 ## Alpha wolf
 
-The great wolf, and holy father of all. The alpha wolf is the very first wolf to have gone through the mutation, and as such has developped the ability to infect non-wolves, recruiting more and more allies on to their side. Through getting bitten by the infectious wolf, one will slowly start to morph into an unholy werewolf, and will then join their cause and fight against the rest of the village with them, even against their former friends and allies.
+The great wolf, and holy father of all. The alpha wolf is the very first wolf to have gone through the mutation, and as such has developed the ability to infect non-wolves, recruiting more and more allies on to their side. Through getting bitten by the infectious wolf, one will slowly start to morph into an unholy werewolf, and will then join their cause and fight against the rest of the village with them, even against their former friends and allies.
 
 ## Fallen angel
 
@@ -124,7 +124,7 @@ Blessed or cursed, they can't tell. They're trying to get the villagers to get r
 
 ## Turncoat
 
-The only thing this person cares about is their own benefit. They will shift their allegience to anyone for as long as they can hold something beneficial from it. They will not hesitate to betray their friends to get to their means, for as long as they survive with the allegience they've taken...
+The only thing this person cares about is their own benefit. They will shift their allegiance to anyone for as long as they can hold something beneficial from it. They will not hesitate to betray their friends to get to their means, for as long as they survive with the allegiance they've taken...
 
 ## Vengeful ghost
 
