@@ -10,7 +10,7 @@ The default game mode. This mode has cultist appear at 7p only, and the neutral 
 ## Foolish
 **Players:** 8 - 24<br />
 **Frequency:** 8 (12.90%)<br />
-Be careful with your lynches because fool is always there, trying to steal the win. Seer is also downgraded to an oracle in this game mode, and clone appears at 11p.
+Be careful with your lynches because the fool is always there, trying to steal the win. Hunter appears at 9p to make it easier for the village to eliminate wolves and fools. Seer is also downgraded to an oracle in this game mode, and clone appears at 11p.
 
 ## Mad
 **Players:** 7 - 22<br />
@@ -25,12 +25,12 @@ The classic ##werewolf game mode from before all the new modes. It looks exactly
 ## Lycan
 **Players:** 7 - 21<br />
 **Frequency:** 6 (9.68%)<br />
-This game mode is centered around lycans. There aren't many wolves (2 at 10p and traitors at 8p/15p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter to hunt down all the wolves before enough lycans turn. This game mode also has a clone at 9p and a second clone at 17p.
+This game mode is centered around lycans, which when targeted by wolves during the night, become wolves themselves. There aren't many wolves to start (2 at 10p and traitor at 8p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter(s) to hunt down all the wolves before enough lycans turn. This game mode also has a clone at 9p and a second clone at 17p.
 
 ## Aleatoire
 **Players:** 8 - 24<br />
 **Frequency:** 4 (6.45%)<br />
-This game mode was created Metacity and balanced / added by woffle. It features modified shaman totem chances, they can now get death (20%), protection (40%), silence (10%), desperation (5%), pestilence (5%), or retribution (20%). At 10p there is always a sharpshooter, never a regular gunner. There is also a vengeful ghost at 10p and a time lord at 21p, other roles are an amnesiac and hag at 12p and a lycan at 15p.
+This game mode was created Metacity and balanced / added by woffle. It focuses on disguised roles or roles that are unsafe to kill, featuring two cursed villagers at 8p, a vengeful ghost at 10p, an amnesiac and hag at 12p, and a time lord at 21p. It features modified shaman totem chances; they can now get death (20%), protection (40%), silence (10%), desperation (5%), pestilence (5%), or retribution (20%). At 10p there is always a regular gunner, never a sharpshooter. Also watch out for assassins at 10p and 12p who can accidentally kill important safes.
 
 ## Alpha
 **Players:** 7 - 24<br />
@@ -45,15 +45,15 @@ In this game mode, roles are not revealed when players die. You have to really t
 ## Evilvillage
 **Players:** 6 - 18<br />
 **Frequency:** 1 (1.61%)<br />
-The majority of the people in this mode are followers of an evil cult and are trying to take over the village in collaboration with the wolf (2 wolves at 15p). A few stalwart villagers are all that stands in their way, namely a hunter at 6p, joined by an oracle at 8p, and further bolstered by a guardian angel at 10p. At 8p, a cursed villager is added to make life more difficult for the oracle and hunter. At 10p, the wolf gains a minion to assist him with his dirty deeds but a fool also tagged along and is trying to put a wrench in the cult's plot. At 15p, the oracle graduates into a seer and the village gains a shaman and a villager.
+The majority of the people in this mode are followers of an evil cult and are trying to take over the village in collaboration with the wolf (2 wolves at 15p). A few stalwart villagers are all that stands in their way, namely a hunter at 6p, joined by a seer at 8p, and further bolstered by a guardian angel at 10p. At 8p, a cursed villager is added to make life more difficult for the oracle and hunter. At 10p, the wolf gains a minion to assist him with his dirty deeds but a fool also tagged along and is trying to put a wrench in the cult's plot. At 12p, the village gains a shaman, and at 15p they gain another hunter, but unfortunately let a second wolf into the village.
 
-Win conditions are modified. For wolves and cultists to win, they must kill _every_ village-side person (including the regular villager at 15p). For the villagers to win, they must simply kill the wolf. The fool wins as per normal by being lynched.
+Win conditions are modified. For wolves and cultists to win, they must kill _every_ village-side person (including the regular villager at 15p). For the villagers to win, they must simply kill the wolf, or both wolves at 15p. The fool wins as per normal by being lynched.
 
 ## Charming
 **Players:** 5 - 24<br />
 **Frequency:** 4 (6.45%)<br />
 
-This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Werekitten appears at 10p and Warlock at 12p. There is also a vengeful ghost at 11p and a mayor at 14p.
+This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Charmed players should claim to narrow down the piper before they can snatch the win away. This mode also features a greatly altered roleset, with werekitten appearing at 10p instead of a wolf cub, and warlock at 12p instead of a werecrow. Shaman also doesn't appear until 10p, but a second shaman also appears at 22p! There is also a vengeful ghost at 11p and a mayor at 14p.
 
 ***
 
@@ -74,7 +74,7 @@ Named after drunk gunners, this mode features many gunners (virtually all the no
 **Frequency:** 0<br />
 True to its name, Random generates a random roleset and provides everyone with a role. There are no normal villagers or cultists, although vengeful ghosts and time lords will still be told they are a villager. The wolf team will always have at least one member who is able to kill, although that might not be a normal wolf. 
 
-Other random setting changes include: The mad scientist getting a new target when one target dies (skipping the dead player), every role including wolves having the possibility of becoming a gunner or assassin, lovers winning with fool lovers, alpha wolf's bite victims turning in two nights instead of the usual three nights, and role reveal being disabled for the entirety in the game mode.
+Other random setting changes include: The mad scientist getting a new target when one target dies (skipping the dead player), every role including wolves having the possibility of becoming a gunner or assassin, lovers winning with fool lovers, alpha wolf's bite victims turning in two nights instead of the usual three nights, and a randomized selection between role reveal, team reveal, and no reveal.
 
 ## Guardian
 **Players:** 8 - 16<br />
