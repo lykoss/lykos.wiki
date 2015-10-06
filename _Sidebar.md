@@ -1,6 +1,7 @@
 **For players**
 * [[Roles|Home]]
 * [[Game modes]]
+* [[FAQ]]
 * [[Pingif]]
 * [[Lore]]
 
