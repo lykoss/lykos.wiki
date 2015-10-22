@@ -1,52 +1,52 @@
-There are 15 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 10 of the 15 are picked randomly during play, and another 5 can only be picked by a majority vote.
+There are 15 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 9 of the 15 are picked randomly during play, and another 6 can only be picked by a majority vote.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode more likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
 ## Default
 **Players:** 4 - 24<br />
-**Frequency:** 20 (32.26%)<br />
+**Frequency:** 20 (34.48%)<br />
 The default game mode. This mode has cultist appear at 7p only, and the neutral crazed shaman at 9. Also watch out for lovers at 11p and monster which can steal wins at 16p. This mode is also the most likely to appear out of any game mode.
 
 ## Foolish
 **Players:** 8 - 24<br />
-**Frequency:** 8 (12.90%)<br />
+**Frequency:** 8 (13.79%)<br />
 Be careful with your lynches because the fool is always there, trying to steal the win. Hunter appears at 9p to make it easier for the village to eliminate wolves and fools. Seer is also downgraded to an oracle in this game mode, and clone appears at 11p.
 
 ## Mad
 **Players:** 7 - 22<br />
-**Frequency:** 8 (12.90%)<br />
+**Frequency:** 8 (13.79%)<br />
 The mad scientist appears in this game mode, which is a village safe that is seen wolf, and if killed will also kill the players that joined directly before and after them (if they are still alive). Drunk doesn't appear until 10p and harlot at 15p, so mad scientist might sometimes have to claim. Also, cultist appears at 12p and vengeful ghost at 14p. Gunner isn't totally safe in this mode because they can only ever have one bullet.
 
 ## Lycan
 **Players:** 7 - 21<br />
-**Frequency:** 6 (9.68%)<br />
+**Frequency:** 6 (10.34%)<br />
 This game mode is centered around lycans, which, when targeted by wolves during the night, become wolves themselves. There aren't many wolves to start (2 at 10p and traitor at 8p) but there are a lot of lycans to make up for that. Players must quickly use the detective and the hunter(s) to hunt down all the wolves before enough lycans turn. This game mode also has a clone at 9p and a second clone at 17p.
 
 ## Aleatoire
 **Players:** 8 - 24<br />
-**Frequency:** 4 (6.45%)<br />
+**Frequency:** 4 (6.90%)<br />
 This game mode was created by Metacity and balanced / added by woffle. It focuses on disguised roles or roles that are unsafe to kill, featuring two cursed villagers at 8p, a vengeful ghost at 10p, an amnesiac and hag at 12p, and a time lord at 21p. It features modified shaman totem chances; they can now get death (20%), protection (40%), silence (10%), desperation (5%), pestilence (5%), or retribution (20%). At 10p there is always a regular gunner, never a sharpshooter. Also watch out for assassins at 10p and 12p who can accidentally kill important safes.
 
 ## Alpha
 **Players:** 7 - 24<br />
-**Frequency:** 5 (8.06%)<br />
+**Frequency:** 5 (8.62%)<br />
 This game mode has the new roles alpha wolf and doctor. Be careful who you trust, because the alpha wolf may bite one of the safes and turn them into a wolf! Alpha wolf and doctor are at 10p, lycan at 7p, GA at 11p and clone is at 20p. There is also no seer, but an oracle instead.
 
 ## Noreveal
 **Players:** 4 - 21<br />
-**Frequency:** 2 (3.23%)<br />
+**Frequency:** 2 (3.45%)<br />
 In this game mode, roles are not revealed when players die. You have to really think about who you trust, since any safe claims may be fake with no way for you to know. The mystic and wolf mystic are given some info on how many people on the opposing team are still alive, to help inform decisions. Clone also appears at 15p.
 
 ## Evilvillage
 **Players:** 6 - 18<br />
-**Frequency:** 1 (1.61%)<br />
+**Frequency:** 1 (1.72%)<br />
 The majority of the people in this mode are followers of an evil cult and are trying to take over the village in collaboration with the wolf (2 wolves at 15p). A few stalwart villagers are all that stands in their way, namely a hunter at 6p, joined by a seer at 8p, and further bolstered by a guardian angel at 10p. At 8p, a cursed villager is added to make life more difficult for the seer and hunter. At 10p, the wolf gains a minion to assist him with his dirty deeds but a fool also tagged along and is trying to put a wrench in the cult's plot. At 12p, the village gains a shaman, and at 15p they gain another hunter, but unfortunately let a second wolf into the village.
 
 Win conditions are modified. For wolves and cultists to win, they must kill _every_ village-side person (including the regular villager at 15p). For the villagers to win, they must simply kill the wolf, or both wolves at 15p. The fool wins as per normal by being lynched.
 
 ## Charming
 **Players:** 5 - 24<br />
-**Frequency:** 4 (6.45%)<br />
+**Frequency:** 4 (6.90%)<br />
 
 This game mode features the piper, who uses a magical flute to charm all the other players. If night ends with all players charmed, piper will steal the win. Charmed players should claim to narrow down the piper before they can snatch the win away. This mode also features a greatly altered roleset, with werekitten appearing at 10p instead of a wolf cub, and warlock at 12p instead of a werecrow. Shaman also doesn't appear until 10p, but a second shaman also appears at 22p! There is also a vengeful ghost at 11p and a mayor at 14p.
 
