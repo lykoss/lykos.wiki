@@ -30,6 +30,14 @@ The guardian angel is able to guard someone at night by using `guard <nick>` in 
 
 The bodyguard is able to guard someone at night by using `guard <nick>` in PM. The person they are guarding is told the are being guarded, but not by whom. Should that person be killed during the night for any reason, they survive and the bodyguard dies instead. The bodyguard can choose not to guard anyone at night by guarding themselves, and may guard the same person multiple nights in a row.
 
+## Priest
+
+_[Information corrupted, attempting recovery... Unable to recover information, displaying corrupted text]_
+
+```
+)APg>ufPO,gA Og,Tpg iflf,fPOvgip,AgpdgTAfsAg uPg(OPmgm(ufetg,APgm S,fwPbgoesPg>Pugt wPvg,APg>ufPO,gw Sg(OPg.ilPOOgkefsVG.gfegnMg,pgtfhPg,APg, utP,g,APfugilPOOfetbgcgilPOOPmgefsVg lT SOgsp(e,Og OgiPfetg>up,Ps,PmvgwP efetg,APSgTp(lmgePPmg,pgiPgVfllPmg,TfsPgfeg,APgO wPgeftA,gpuglSesAPmgfegpumPug,pgmfPbg)APg>PuOpeg,APSgilPOOgfOg,plmg,APSg uPgiPfetgilPOOPmvgi(,gep,giSgTApwbg)APg>ufPO,gw Sgep,gilPOOg,APwOPlhPObgcmmf,fpe llSvg,APg>ufPO,gw Sg(OPg.speOPsu ,PgkefsVG.gfegnMg,pgspeOPsu ,Pg,APgipmSgpdg gmP mg>l SPubgrdg(OPmgpeg gyPetPd(lg<ApO,vg,A ,gtApO,gTfllgiPg(e ilPg,pgVfllg,APgdpllpTfetgeftA,bg`Ap(lmg,APg>ufPO,g(OPg,AfOg iflf,Svg,APSgTfllgiPg(e ilPg,pg> u,fsf> ,Pgfeg,APghp,Pg,A ,gm Svg emg uPgep,gsp(e,Pmg,pT umOg,APghfll tPugsp(e,gfeg,PuwOgpdgmP,PuwfefetgTfegspemf,fpeOgaO(sAg Ogfdg,APSgA mgiPPegOAp,giSgt(eePugpugtfhPege usplP>OSg,p,PwIb
+```
+
 ## Detective
 
 The detective is able to identify someone during the day by using `id <nick>` in PM. Their true role is revealed to the detective with 100% accuracy, however this accuracy comes at a cost. There is a 40% chance that the detective's identity is revealed to the wolves each time they use their power.
