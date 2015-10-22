@@ -17,11 +17,6 @@ Be careful with your lynches because the fool is always there, trying to steal t
 **Frequency:** 8 (12.90%)<br />
 The mad scientist appears in this game mode, which is a village safe that is seen wolf, and if killed will also kill the players that joined directly before and after them (if they are still alive). Drunk doesn't appear until 10p and harlot at 15p, so mad scientist might sometimes have to claim. Also, cultist appears at 12p and vengeful ghost at 14p. Gunner isn't totally safe in this mode because they can only ever have one bullet.
 
-## Classic
-**Players:** 4 - 21<br />
-**Frequency:** 4 (6.45%)<br />
-The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still working the same. You also cannot !abstain in this game mode.
-
 ## Lycan
 **Players:** 7 - 21<br />
 **Frequency:** 6 (9.68%)<br />
@@ -58,6 +53,11 @@ This game mode features the piper, who uses a magical flute to charm all the oth
 ***
 
 The following game modes can only be picked if at least half (>=50%) of the players vote for it. If the vote is split 50/50 then one of the two game modes will be randomly chosen.
+
+## Classic
+**Players:** 4 - 21<br />
+**Frequency:** 0<br />
+The classic ##werewolf game mode from before all the new modes. It looks exactly the same as it used to, with the old GA role renamed to bodyguard but still working the same. You also cannot !abstain in this game mode.
 
 ## Rapidfire
 **Players:** 6 - 24<br />
