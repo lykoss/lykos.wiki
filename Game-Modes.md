@@ -86,4 +86,4 @@ Win conditions are modified. For village to win, they must kill every wolf _whil
 ## Valentines
 **Players:** 8 - 24<br />
 **Frequency:** 0<br />
-In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Monster and mad scientist also join in at 12p and 18p respectively.
+In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Win conditions are changed; if all remaining players are in a single "cluster" of lovers, they all win. Monster and mad scientist also join in at 12p and 18p respectively.
