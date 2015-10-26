@@ -244,6 +244,10 @@ Templates are additional roles that are added on top of the role a player is ass
 
 A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, wolves, alpha wolves, werecrows, wolf cubs, mad scientists, monsters, jesters, and fools may never be cursed. The warlock is a special wolf aligned role that can also give people this role every night.
 
+## Blessed Villager
+
+A blessed villager is very difficult to kill, they must either be voted or targeted twice in the same night in order to die. A blessed villager protected from death this way does not print out any special message, making it sometimes seem like the wolves did not kill that night or they targeted other difficult-to-kill roles such as monster. A blessed villager is not protected against a fallen angel, however. By default, only regular villagers may be blessed villagers, and even then the template is never given out to gunners, assassins, or cursed villagers.
+
 ## Gunner
 
 A gunner is given a gun that shoots special silver bullets. They can use the gun by using `!shoot <nick>` in channel during the day. If a wolf, werecrow, or wolf cub is hit, they die immediately. Every other role has a small chance of dying but will probably just be wounded instead. A wounded person is unable to participate in the vote and will cause the number of wolves vs villagers to be recalculated to determine if the wolf team wins. The gunner also has a chance to miss and for the gun to explode, killing the gunner. Wolf team roles, fools, and lycans may never be the gunner. If a gunner is killed by the wolves at night and they have bullets remaining, they have a 25% chance to kill a wolf. If there are bullets remaining after that, the wolves will pick up the gun and have 1 bullet at their disposal.
