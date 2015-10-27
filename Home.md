@@ -64,7 +64,7 @@ Once per game at night, the hunter may kill someone by using `kill <nick>` in PM
 
 ## Vigilante
 
-🌙➕`!kill <nick>`➡️💀(🐺🐈🐦👼🔮😈👹)➕☀️👮 or 💀(❌🐺🐈🐦👼🔮😈👹)➕💀👮
+🌙➕`!kill <nick>`➡️💀(🐺🐈🐦👼🔮😈🕶👹)➕☀️👮 or 💀(❌🐺🐈🐦👼🔮😈🕶👹)➕💀👮
 
 ## Shaman
 
