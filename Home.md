@@ -32,11 +32,7 @@ The bodyguard is able to guard someone at night by using `guard <nick>` in PM. T
 
 ## Priest
 
-_[Information corrupted, attempting recovery... Unable to recover information, displaying corrupted text]_
-
-```
-)APg>ufPO,gA Og,Tpg iflf,fPOvgip,AgpdgTAfsAg uPg(OPmgm(ufetg,APgm S,fwPbgoesPg>Pugt wPvg,APg>ufPO,gw Sg(OPg.ilPOOgkefsVG.gfegnMg,pgtfhPg,APg, utP,g,APfugilPOOfetbgcgilPOOPmgefsVg lT SOgsp(e,Og OgiPfetg>up,Ps,PmvgwP efetg,APSgTp(lmgePPmg,pgiPgVfllPmg,TfsPgfeg,APgO wPgeftA,gpuglSesAPmgfegpumPug,pgmfPbg)APg>PuOpeg,APSgilPOOgfOg,plmg,APSg uPgiPfetgilPOOPmvgi(,gep,giSgTApwbg)APg>ufPO,gw Sgep,gilPOOg,APwOPlhPObgcmmf,fpe llSvg,APg>ufPO,gw Sg(OPg.speOPsu ,PgkefsVG.gfegnMg,pgspeOPsu ,Pg,APgipmSgpdg gmP mg>l SPubgrdg(OPmgpeg gyPetPd(lg<ApO,vg,A ,gtApO,gTfllgiPg(e ilPg,pgVfllg,APgdpllpTfetgeftA,bg`Ap(lmg,APg>ufPO,g(OPg,AfOg iflf,Svg,APSgTfllgiPg(e ilPg,pg> u,fsf> ,Pgfeg,APghp,Pg,A ,gm Svg emg uPgep,gsp(e,Pmg,pT umOg,APghfll tPugsp(e,gfeg,PuwOgpdgmP,PuwfefetgTfegspemf,fpeOgaO(sAg Ogfdg,APSgA mgiPPegOAp,giSgt(eePugpugtfhPege usplP>OSg,p,PwIb
-```
+The priest has two abilities, both of which are used during the daytime. Once per game, the priest may use `bless <nick>` in PM to give the target their blessing. A blessed nick always counts as being protected, meaning they would need to be killed twice in the same night or lynched in order to die. The person they bless is told they are being blessed, but not by whom. The priest may not bless themselves. Additionally, the priest may use `consecrate <nick>` in PM to consecrate the body of a dead player. If used on a Vengeful Ghost, that ghost will be unable to kill the following night. Should the priest use this ability, they will be unable to participate in the vote that day, and are not counted towards the villager count in terms of determining win conditions (such as if they had been shot by gunner or given narcolepsy totem).
 
 ## Detective
 
