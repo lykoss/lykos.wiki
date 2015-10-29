@@ -38,6 +38,10 @@ The priest has two abilities, both of which are used during the daytime. Once pe
 
 The detective is able to identify someone during the day by using `id <nick>` in PM. Their true role is revealed to the detective with 100% accuracy, however this accuracy comes at a cost. There is a 40% chance that the detective's identity is revealed to the wolves each time they use their power.
 
+## Prophet
+
+The prophet is able to receive divine visions of who has a role by using `pray <role>` in PM at night. The first time it is used each night, they are given half of the playerlist, with knowledge that at least one of those players has the specified role. The prophet can then attempt to pray again that night, if successful the nick of a person with that role will be revealed. The first time they pray, there is a 40% chance they reveal themselves to a person with that role, should this happen they will be unable to pray again that night. The second time they pray, that chance is increased to 80%. This can be used to identify any role, including templates and hidden roles. If multiple people have the same role, only one person is given each night, and the same person is never given twice for the same role.
+
 ## Augur
 
 The augur is able to determine what side a player is on by using `see <nick>` in PM at night. Similar to the detective, their true side at the current time is revealed with 100% accuracy. A blue aura indicates the player is on the village team, a red aura indicates wolf team (including cultists and minions), and a grey aura indicates a true neutral role (fool, crazed shaman, jester, monster, etc.). Be wary about trusting blues though, as lycans will show as blue before they turn and lovers with wolf partners may have ulterior motives...
