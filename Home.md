@@ -240,6 +240,10 @@ The monster wins instead of the normal winners if they survive until the end of 
 
 The piper attempts to charm all other players. They can charm two players each night using `charm <nick1> [and] <nick2>` in PM. Charmed players are told who all of the other charmed players are once day breaks, but not who the piper is. If the piper survives until daytime and manages to charm every other alive player, they win. If the piper would win at the same time as another team (village, wolves, monsters), the piper takes precedence. Lovers of the piper win with them, however other lovers do not. Charmed players keep their original role and do not gain any additional powers by being charmed. Additionally, charmed players do not win if the piper wins. The piper is seen as a villager by the seer and oracle.
 
+## Dullahan
+
+The dullahan is given a list of players at the start of the game that they need to kill. To achieve this, they can kill someone each night by using `kill <nick>` in PM. If all of the players in the list are dead at the end of the game, the dullahan wins in addition to the normal winners. The dullahan does not need to directly kill all of the players in the list in order to win, nor do they need to survive until the end. The dullahan is seen as the dullahan by the seer, and as not wolf by the oracle. Should the village attempt to kill the dullahan, they can expect consequences; anyone killing the dullahan at night may themselves die along with them, and the last person to vote them during the day will die.
+
 # Templates
 
 Templates are additional roles that are added on top of the role a player is assigned to. Each player has exactly one role, but they may have zero or more templates in addition to it.
