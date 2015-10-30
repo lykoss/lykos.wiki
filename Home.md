@@ -242,7 +242,7 @@ The piper attempts to charm all other players. They can charm two players each n
 
 ## Dullahan
 
-The dullahan is given a list of players at the start of the game that they need to kill. To achieve this, they can kill someone each night by using `kill <nick>` in PM. If all of the players in the list are dead at the end of the game, the dullahan wins in addition to the normal winners. The dullahan does not need to directly kill all of the players in the list in order to win, nor do they need to survive until the end. The dullahan is seen as the dullahan by the seer, and as not wolf by the oracle. Should the village attempt to kill the dullahan, they can expect consequences; anyone killing the dullahan at night may themselves die along with them, and the last person to vote them during the day will die.
+The dullahan is given a list of players at the start of the game that they need to kill. To achieve this, they can kill someone each night by using `kill <nick>` in PM. If all of the players in the list are dead at the end of the game, the dullahan wins in addition to the normal winners. The dullahan does not need to directly kill all of the players in the list in order to win, nor do they need to survive until the end. Should the village attempt to kill the dullahan, they can expect consequences; anyone killing the dullahan at night may themselves die along with them, and the last person to vote them during the day will die.
 
 # Templates
 
