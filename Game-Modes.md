@@ -1,4 +1,4 @@
-There are 15 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 9 of the 15 are picked randomly during play, and another 6 can only be picked by a majority vote.
+There are 16 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 9 of the 16 are picked randomly during play, and another 7 can only be picked by a majority vote.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode more likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
@@ -87,3 +87,8 @@ Win conditions are modified. For village to win, they must kill every wolf _whil
 **Players:** 8 - 24<br />
 **Frequency:** 0<br />
 In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Win conditions are changed; if all remaining players are in a single "cluster" of lovers, they all win. Monster and mad scientist also join in at 12p and 18p respectively.
+
+## Sleepy
+**Players:** 8 - 24<br />
+**Frequency:** 0<br />
+This game mode has many modified roles and other events, for a spooky experience. The main role is priest at 10p, which is always guaranteed to also have the blessed villager and prophet templates. This means they can't be easily killed without the cooperation of the wolves and dullahan, and they are very powerful. Dullahan always appears in this mode, with the special condition that one of their targets is always priest. Vigilante also appears at 12p, meaning multiple players will often die every night.
