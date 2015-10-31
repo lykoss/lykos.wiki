@@ -238,7 +238,11 @@ The jester attempts to get the village to lynch them during the day. If the jest
 
 ## Monster
 
-The monster wins instead of the normal winners if they survive until the end of the game (fool winning takes precedence over monster winning).  The monster cannot be killed by the wolves, and is seen as a wolf by the seer and oracle.
+The monster wins instead of the normal winners if they survive until the end of the game (fool winning and demoniac winning takes precedence over monster winning).  The monster cannot be killed by the wolves, and is seen as a wolf by the seer and oracle.
+
+## Demoniac
+
+The demoniac wins instead of the normal winners if they survive until the end of the game and all wolves are dead (fool winning takes precedence over demoniac winning). The demoniac is seen as villager by the seer and oracle.
 
 ## Piper
 
