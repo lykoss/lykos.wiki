@@ -172,6 +172,10 @@ The fallen angel is a very rare role, that only appears under specific circumsta
 
 The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles (time lord). They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night. The wolf mystic can kill like any other wolf.
 
+## Doomsayer
+
+The doomsayer is able to peer into the future and see how bad luck will befall someone, sealing their fate. They can use `see <nick>` in PM to either kill that nick that night, inflict them with lycanthropy the following night (meaning if wolves attack them they will turn into wolf), or make them incredibly ill for the next day (meaning they are unable to vote as if wounded or perform any other action as if silenced). In addition to their see power, they can kill like any other wolf by using `kill <nick>` in PM. The doomsayer can both see and kill in the same night.
+
 ## Cultist
 
 The most simple wolf team role, they do not have any special powers or extra information, but they are attempting to help the wolves win.  Despite being counted as a "villager" for the wolf team win condition, they win alongside the wolves. Cultists are seen as villagers by the seer and oracle.
