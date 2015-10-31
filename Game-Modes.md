@@ -89,7 +89,7 @@ Win conditions are modified. For village to win, they must kill every wolf _whil
 In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Win conditions are changed; if all remaining players are in a single "cluster" of lovers, they all win. Monster and mad scientist also join in at 12p and 18p respectively.
 
 ## Sleepy
-**Players:** 8 - 24<br />
+**Players:** 4 - 24<br />
 **Frequency:** 0<br />
 This game mode has many modified roles and other events, for a spooky experience. The main role is priest at 10p, which is always guaranteed to also have the blessed villager and prophet templates. This means they can't be easily killed without the cooperation of the wolves and dullahan, and they are very powerful. Dullahan always appears in this mode, with the special condition that one of their targets is always priest. Vigilante also appears at 12p, meaning multiple players will often die every night.
 
