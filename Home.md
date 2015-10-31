@@ -174,7 +174,7 @@ The wolf mystic is told how many members with powers are on the village team eac
 
 ## Doomsayer
 
-The doomsayer is able to peer into the future and see how bad luck will befall someone, sealing their fate. They can use `see <nick>` in PM to either kill that nick that night, inflict them with lycanthropy the following night (meaning if wolves attack them they will turn into wolf), or make them incredibly ill for the next day (meaning they are unable to vote as if wounded or perform any other action as if silenced). In addition to their see power, they can kill like any other wolf by using `kill <nick>` in PM. The doomsayer can both see and kill in the same night.
+The doomsayer is able to peer into the future and see how bad luck will befall someone, sealing their fate. They can use `see <nick>` in PM to either kill that nick that night, inflict them with lycanthropy the following night (meaning if wolves attack them they will turn into wolf), or make them incredibly ill for the next day (meaning they are unable to vote as if wounded or perform any other action as if silenced). In addition to their see power, they can kill like any other wolf by using `kill <nick>` in PM. The doomsayer can both see and kill in the same night. Seers, oracles, and augurs turn into this role if bitten by the alpha wolf.
 
 ## Cultist
 
