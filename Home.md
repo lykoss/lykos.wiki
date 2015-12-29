@@ -74,7 +74,7 @@ Every night, the vigilante may kill someone by using `kill <nick>` in PM, or `pa
 
 ## Shaman
 
-Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans and (CS) if they are available to crazed shamans.
+Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans, (CS) if they are available to crazed shamans, and (WS) if they are available to wolf shamans.
 
 ### Death Totem (S, CS)
 
@@ -84,7 +84,7 @@ Whoever is given the death totem will automatically die the following day. A har
 
 If the person with the revealing totem is lynched during the day, they will survive and have their role revealed to the channel instead. Everyone else will appear as their actual role, including the traitor and the amnesiac. When an amnesiac is lynched they will immediately remember their new role.
 
-### Silence Totem (S, CS)
+### Silence Totem (S, CS, WS)
 
 The person with the silence totem is unable to use any special powers they may have during the day and the following night phase (so they are silenced the night after being given the totem).
 
@@ -92,15 +92,15 @@ The person with the silence totem is unable to use any special powers they may h
 
 If the person with the desperation totem is lynched during the day, the last person to vote them will also die.
 
-### Protection Totem (S, CS)
+### Protection Totem (S, CS, WS)
 
 The person with the protection is protected against any external form of death (such as wolves, hunter, assassins, vengeful ghosts, or death totems). Lover suicide is not protected against. Protection totems (or any other type of protection), and death totems (any other type of kill) will stack and may cancel each other out. 
 
-### Impatience Totem (S, CS)
+### Impatience Totem (S, CS, WS)
 
 The person with the impatience totem is counted as having voted for everyone except for themselves. They may still vote, but they are counted regardless of whether or not they do. Equal numbers of Pacifism and Impatience totems cancel each other out, making the person with both totems vote normally.
 
-### Pacifism Totem (S, CS)
+### Pacifism Totem (S, CS, WS)
 
 The person with the pacifism totem is counted as abstaining. It won't show up in !votes that they are abstaining. They may still use !vote, but their vote does not count. Equal numbers of Pacifism and Impatience totems cancel each other out, making the person with both totems vote normally.
 
@@ -116,11 +116,11 @@ The person with the narcolepsy totem is unable to participate in the vote during
 
 The first person to target the person with the exchange totem the night after they receive it swaps roles with the totem bearer. Each person is told their new role, and may use it immediately that night. All previous actions such as a harlot visiting are retracted (harlot, bodyguard, and GA target get told their visitor disappeared). A wolf selecting the bearer of an exchange totem is swapped immediately even if the kill is not yet finalized due to other wolves not voting.
 
-### Lycanthropy Totem (CS)
+### Lycanthropy Totem (CS, WS)
 
 If the bearer of the lycanthropy totem is targeted by wolves the following night, they become a wolf instead of dying. They do not keep their former role, but do keep any templates they have.
 
-### Luck Totem (CS)
+### Luck Totem (CS, WS)
 
 If the bearer of the luck totem is targeted during the next day and night for any reason, the person targeting them will instead target one of the players directly adjacent to them, according to !join order. Dead players are skipped when considering who is adjacent.
 
@@ -128,13 +128,17 @@ If the bearer of the luck totem is targeted during the next day and night for an
 
 If the bearer of the pestilence totem is killed by wolves the following night, the wolves become ill and will be unable to kill the night after.
 
-### Retribution Totem (CS)
+### Retribution Totem (CS, WS)
 
 If the bearer of the retribution totem would be killed the night they receive the totem, they also kill one person targeting them, selected at random. This can kill wolf cubs, but not traitor or observing werecrows. If a dead vengeful ghost is selected this way, that vengeful ghost will no longer be able to kill.
 
-### Misdirection Totem (CS)
+### Misdirection Totem (CS, WS)
 
 If the bearer of the misdirection totem would use a power the following day and night, they miss their intended target and instead target on of the players directly adjacent to them, according to !join order. Dead players are skipped when considering who is adjacent.
+
+### Deceit Totem (CS, WS)
+
+If the bearer of the misdirection totem is seen by the seer or oracle, false results are returned. If the target would be seen as "villager" they are now seen as wolf, and if as "wolf" they are now seen as "villager. This totem can also has an effect when given directly to the seer or oracle. In that case, the false results are always returned. If both the actor and target have a deceit totem, the totems cancel each other out and normal results are returned. The totem also has no effect for things seen as roles besides "wolf" and "villager", the normal results are always returned. 
 
 ## Doctor
 
@@ -173,6 +177,10 @@ The fallen angel is a very rare role, that only appears under specific circumsta
 ## Wolf Mystic
 
 The wolf mystic is told how many members with powers are on the village team each night. This includes every role listed in the Village Team section, except plain villagers and hidden roles (time lord). They are told the information immediately when night starts and cannot get updated info when village team members die, until the next night. The wolf mystic can kill like any other wolf.
+
+## Wolf Shaman
+
+The wolf shaman is a wolf-sided shaman with the ability to kill like any other wolf. Each night they also get a totem, and can give it to another player with `give <nick>`. The totems available to them, all with equal frequency, are protection, silence, impatience, pacifism, lycanthropy, luck, retribution, misdirection, and deceit. They are told what the totem is, and can kill and give a totem at the same time.
 
 ## Doomsayer
 
