@@ -138,7 +138,7 @@ If the bearer of the misdirection totem would use a power the following day and 
 
 ### Deceit Totem (CS, WS)
 
-If the bearer of the misdirection totem is seen by the seer or oracle, false results are returned. If the target would be seen as "villager" they are now seen as wolf, and if as "wolf" they are now seen as "villager. This totem can also has an effect when given directly to the seer or oracle. In that case, the false results are always returned. If both the actor and target have a deceit totem, the totems cancel each other out and normal results are returned. The totem also has no effect for things seen as roles besides "wolf" and "villager", the normal results are always returned. 
+If the bearer of the deceit totem is seen by the seer or oracle the following night, they are seen as the opposite of what they would normally be seen as. If given directly to the seer or oracle, all of their visions will return the opposite result the following night. If both the seer or oracle as well as their target have a deceit totem, the totems cancel each other out and normal results are returned. Multiple deceit totems on the same person do not stack.
 
 ## Doctor
 
@@ -180,7 +180,7 @@ The wolf mystic is told how many members with powers are on the village team eac
 
 ## Wolf Shaman
 
-The wolf shaman is a wolf-sided shaman with the ability to kill like any other wolf. Each night they also get a totem, and can give it to another player with `give <nick>`. The totems available to them, all with equal frequency, are protection, silence, impatience, pacifism, lycanthropy, luck, retribution, misdirection, and deceit. They are told what the totem is, and can kill and give a totem at the same time.
+The wolf shaman is a wolf-sided shaman, giving out totems each night to further their evil goals. Each night, the wolf shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the wolf shaman knows which totem it is, not even the recipient is told). For a list of totems available to wolf shaman, please see the shaman section. In addition to their totem power, they can kill like any other wolf by using `kill <nick>` in PM. The wolf shaman can both give a totem and kill in the same night. Shamans and crazed shamans turn into this role if bitten by the alpha wolf.
 
 ## Doomsayer
 
