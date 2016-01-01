@@ -74,7 +74,7 @@ Every night, the vigilante may kill someone by using `kill <nick>` in PM, or `pa
 
 ## Shaman
 
-Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans, (CS) if they are available to crazed shamans, and (WS) if they are available to wolf shamans.
+Each night, the shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` in PM to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the shaman knows which totem it is, not even the recipient is told). Each totem has various effects, as listed below. Totem names are followed by (S) if they are available to shamans, (CS) if they are available to crazed shamans, and (WS) if they are available to wolf shamans.
 
 ### Death Totem (S, CS)
 
@@ -150,15 +150,15 @@ The wolf team wins when the number of players with wolf chat access equal or out
 
 ## Wolf
 
-The wolf is able to kill a target each night by using `kill <nick>` in PM. All of the wolves must collectively agree on a target. The wolf can retract their kill by using `retract` in PM. Wolves always die if shot by the gunner. Wolves have access to wolf chat - all PMs sent to the bot by wolves are sent to every other role with wolf chat access.
+The wolf is able to kill a target each night by using `kill <nick>` in PM. All of the wolves must collectively agree on a target. The wolf can retract their kill by using `retract` in PM. Wolves always die if shot by the gunner.
 
 ## Werecrow
 
-The werecrow can kill a target just like the wolves, however they can also transform into a crow and observe someone at night by using `observe <nick>` in PM. Once a werecrow has chosen to observe someone, they can no longer participate in the kill. Once day breaks, the werecrow is told whether or not the target was in bed all night, where targets that were not in bed all night are all roles that have a night power and used their night power that night, with exception of matchmaker, clone, assassin, and turncoat. If the target did not use their power (harlot staying home, timing out night, etc.), they are observed as in bed all night.  Werecrows are seen as wolf by the seer and oracle and always die if shot by the gunner.  Werecrows have access to wolf chat - all PMs sent to the bot by werecrows are sent to every other role with wolf chat access.
+The werecrow can kill a target just like the wolves, however they can also transform into a crow and observe someone at night by using `observe <nick>` in PM. Once a werecrow has chosen to observe someone, they can no longer participate in the kill. Once day breaks, the werecrow is told whether or not the target was in bed all night, where targets that were not in bed all night are all roles that have a night power and used their night power that night, with exception of matchmaker, clone, assassin, and turncoat. If the target did not use their power (harlot staying home, timing out night, etc.), they are observed as in bed all night.  Werecrows are seen as wolf by the seer and oracle and always die if shot by the gunner.
 
 ## Wolf Cub
 
-The wolf cub has no inherent powers, but if they die for any reason other than idling out/quitting, the wolves will become angry and will be able to kill two targets the following night. They can do so by using `kill <nick1> [and] <nick2>` in PM. Should all of the wolves and werecrows die, all wolf cubs will immediately turn into wolves, this happens before traitors turn. Wolf cubs are seen as wolf by the seer and oracle and always die if shot by the gunner. Wolf cubs have access to wolf chat - all PMs sent to the bot by wolf cubs are sent to every other role with wolf chat access.
+The wolf cub has no inherent powers, but if they die for any reason other than idling out/quitting, the wolves will become angry and will be able to kill two targets the following night. They can do so by using `kill <nick1> [and] <nick2>` in PM. Should all of the wolves and werecrows die, all wolf cubs will immediately turn into wolves, this happens before traitors turn. Wolf cubs are seen as wolf by the seer and oracle and always die if shot by the gunner.
 
 ## Werekitten
 
@@ -180,7 +180,7 @@ The wolf mystic is told how many members with powers are on the village team eac
 
 ## Wolf Shaman
 
-The wolf shaman is a wolf-sided shaman, giving out totems each night to further their evil goals. Each night, the wolf shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the wolf shaman knows which totem it is, not even the recipient is told). For a list of totems available to wolf shaman, please see the shaman section. In addition to their totem power, they can kill like any other wolf by using `kill <nick>` in PM. The wolf shaman can both give a totem and kill in the same night. Shamans and crazed shamans turn into this role if bitten by the alpha wolf.
+The wolf shaman is a wolf-sided shaman, giving out totems each night to further their evil goals. Each night, the wolf shaman is given a random totem to distribute. They are told which totem they have and what its effects are. They may use `give <nick>` in PM to give the totem to someone. They may choose themselves, but may not give a totem to the same person multiple nights in a row. If they do not choose anyone, the totem will be given to a random person. Once day breaks, it is revealed to the channel who received a totem the previous night, but not which totem (only the wolf shaman knows which totem it is, not even the recipient is told). For a list of totems available to wolf shaman, please see the shaman section. In addition to their totem power, they can kill like any other wolf by using `kill <nick>` in PM. The wolf shaman can both give a totem and kill in the same night. Shamans and crazed shamans turn into this role if bitten by the alpha wolf.
 
 ## Doomsayer
 
@@ -192,19 +192,19 @@ The most simple wolf team role, they do not have any special powers or extra inf
 
 ## Minion
 
-During the first night only, the minion is told who all of the wolves, werecrows, and wolf cubs are, but not which roles each of them occupy.  The wolves do not know who the minions are. Similar to the cultist, they win alongside the wolves despite being counted as a "villager" for the wolf team win condition. Minions are seen as villagers by the seer and oracle.
+During the first night only, the minion is told who all of the wolf roles (wolf team roles with access to `kill` as well as wolf cubs) are, but not which roles each of them occupy.  The wolves do not know who the minions are. Similar to the cultist, they win alongside the wolves despite being counted as a "villager" for the wolf team win condition. Minions are seen as villagers by the seer and oracle.
 
 ## Traitor
 
-The traitor has no inherent special powers. However, should all of the wolves and werecrows die, all traitors will immediately turn into wolves. If a traitor dies while still a traitor, they are shown as a villager instead; the only way for the villagers to know someone is a traitor is for the detective to ID them. Traitors are seen as villagers by the seer and oracle. Traitors have access to wolf chat - all PMs sent to the bot by traitors are sent to every other role with wolf chat access.
+The traitor has no inherent special powers. However, should all of the wolves and werecrows die, all traitors will immediately turn into wolves. If a traitor dies while still a traitor, they are shown as a villager instead; the only way for the villagers to know someone is a traitor is for the detective to ID them. Traitors are seen as villagers by the seer and oracle.
 
 ## Hag
 
-Each night, the hag can hex someone by using `hex <nick>` in PM. A hexed player is silenced and cannot use any special powers the following day or the night after that. Hags are seen as villagers by the seer and oracle. Hags have access to wolf chat - all PMs sent to the bot by hags are sent to every other role with wolf chat access.
+Each night, the hag can hex someone by using `hex <nick>` in PM. A hexed player is silenced and cannot use any special powers the following day or the night after that. Hags are seen as villagers by the seer and oracle.
 
 ## Sorcerer
 
-Each night, the sorcerer can observe another player to determine if they are a seer, oracle, or augur by using `observe <nick>` in PM. Unlike the werecrow, the sorcerer is given the results of the observation instantly and can correctly determine seers/oracles/augurs even if they did not use their powers that night. Sorcerers are seen as villagers by the seer and oracle. Sorcerers have access to wolf chat - all PMs sent to the bot by sorcerers are sent to every other role with wolf chat access.
+Each night, the sorcerer can observe another player to determine if they are a seer, oracle, or augur by using `observe <nick>` in PM. Unlike the werecrow, the sorcerer is given the results of the observation instantly and can correctly determine seers/oracles/augurs even if they did not use their powers that night. Sorcerers are seen as villagers by the seer and oracle.
 
 ## Warlock
 
@@ -220,7 +220,7 @@ Lycans have no inherent powers, and begin the game on the village team.  However
 
 ## Turncoat
 
-The turncoat is able to switch between the village and wolf side at will during the game. They can do this by using `side villagers` or `side wolves` at night in pm. They can also use `pass` if they decide not to change sides that night. They are only able to change sides if they haven't the night before, though. Turncoat starts on neither team, and must pick a side by the time the game ends or else they won't win.
+The turncoat is able to switch between the village and wolf side at will during the game. They can do this by using `side villagers` or `side wolves` at night in PM. They can also use `pass` in PM if they decide not to change sides that night. They are only able to change sides if they haven't the night before, though. Turncoat starts on neither team, and must pick a side by the time the game ends or else they won't win.
 
 ## Vengeful Ghost
 
@@ -248,7 +248,7 @@ The jester attempts to get the village to lynch them during the day. If the jest
 
 ## Monster
 
-The monster wins instead of the normal winners if they survive until the end of the game (fool winning and demoniac winning takes precedence over monster winning).  The monster cannot be killed by the wolves, and is seen as a wolf by the seer and oracle.
+The monster wins instead of the normal winners if they survive until the end of the game (fool winning and demoniac winning takes precedence over monster winning). The monster cannot be killed by the wolves, and is seen as a wolf by the seer and oracle.
 
 ## Demoniac
 
