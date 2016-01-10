@@ -63,6 +63,9 @@ This command is only enabled for debug mode unless it is added to ALLOWED_NORMAL
 ### !fsay \<target\> \<message\>
 Causes the bot to say message to target. If used by a non-admin, the only allowed target is the main channel, otherwise can be used to target anything.
 
+### !fspectate \<wolfchat|deadchat\> [on|off]
+Lets you spectate wolfchat or deadchat, or removes you from spectating such. Users in the chat are not alerted that you are spectating, and you will be relayed everything that is said in that chat. If in debug mode, this has no restrictions on use and can be used in-channel. If in normal mode, this command may only be used by dead or unjoined players and will always respond in PM. Active vengeful ghosts are not counted as "dead" for the purpose of using this command.
+
 ### !fstart
 Forces the game to start, ignoring any wait time that is currently in effect. All other conditions for starting (e.g. maximum and minimum players) must still be met.
 
