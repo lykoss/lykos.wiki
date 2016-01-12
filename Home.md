@@ -1,26 +1,26 @@
 # Village Team
 
-The village team wins when they lynch or otherwise kill every wolf team member that can kill at night (i.e. wolves, werecrows, wolf cubs, werekittens, etc.) Other members of the wolf team do not count towards determining this win condition.
+The village team wins when they lynch or otherwise kill every wolf, wolf cub, and werecrow. Other members of the wolf team do not count towards determining this win condition.
 
 ## Villager
 
-The most simple village team role; they do not have any inherent special powers.
+The most simple village team role, they do not have any special powers.
 
 ## Seer
 
-The seer may see someone at night by using `see <nick>` in PM. If that player is a special village team role, they are told the exact role of the chosen player, while if that player is a wolf team role, they are only seen as a wolf. Be wary though, for cursed villagers and mad scientists appear as wolves, and the traitor will appear as a regular villager! Certain other roles appear as villagers instead of their actual role as well; those will be detailed in their respective sections.
+The seer may see someone at night by using `see <nick>` in PM. They are told the role of the chosen player. Be wary though, for cursed villagers and mad scientists appear as wolves, and the traitor will appear as a regular villager! Certain other roles appear as villagers instead of their actual role as well, those will be detailed in their respective sections.
 
 ## Oracle
 
-Essentially a downgraded version of the seer, the oracle may see someone at night by using `see <nick>` in PM. They are only told whether or not the chosen player is a wolf, and not that player's specific role if they are a village team safe. Be wary though, for cursed villagers and mad scientists appear as wolves, and almost every other role will appear as a regular villager!
+The oracle may see someone at night by using `see <nick>` in PM. They are told whether or not the chosen player is a wolf. Be wary though, for cursed villagers and mad scientists appear as wolves, and almost every other role will appear as a regular villager!
 
 ## Village Drunk
 
-The village drunk has no inherent special powers; however, they are seen as the village drunk by the seer, and should they be carrying a gun, they get 3 times the normal number of bullets (albeit at a higher miss and explode chance).
+The village drunk has no inherent special powers, however they are seen as the village drunk by the seer, and should they be carrying a gun, they get 3 times the normal number of bullets (albeit at a higher miss and explode chance).
 
 ## Harlot
 
-The harlot is able to visit someone at night by using `visit <nick>` in PM. They may choose to stay home by visiting themselves. The player they visit is told they are being visited by the harlot and the identity of the harlot visiting them. Should the harlot visit a wolf team member who can kill, or the victim of the wolves, the harlot will die. If the wolves select the harlot as a target and that harlot is visiting someone else, they will not successfully kill them.
+The harlot is able to visit someone at night by using `visit <nick>` in PM. They may choose to stay home by visiting themselves. The player they visit is told they are being visited by the harlot and the identity of the harlot visiting them. Should the harlot visit the victim of the wolves, the harlot will die in addition to the victim. Should the harlot visit a wolf, werecrow, or wolf cub, the harlot will also die. If the wolves select the harlot as a target and that harlot is visiting someone else, they will not successfully kill them.
 
 ## Guardian Angel
 
@@ -32,15 +32,15 @@ The bodyguard is able to guard someone at night by using `guard <nick>` in PM. T
 
 ## Priest
 
-The priest has two abilities, both of which are used during the daytime. Once per game, the priest may use `bless <nick>` in PM to give the target their blessing. A blessed player always counts as being protected, meaning they would need to be killed twice in the same night or lynched in order to die. The person they bless is told they are being blessed, but not by whom. The priest may not bless themselves. Additionally, the priest may use `consecrate <nick>` in PM to consecrate the body of a dead player. If used on a Vengeful Ghost, that ghost will be unable to kill the following night. Should the priest use this ability, they will be unable to participate in the vote that day, and are not counted towards the villager count in terms of determining win conditions (such as if they had been shot by gunner or given narcolepsy totem).
+The priest has two abilities, both of which are used during the daytime. Once per game, the priest may use `bless <nick>` in PM to give the target their blessing. A blessed nick always counts as being protected, meaning they would need to be killed twice in the same night or lynched in order to die. The person they bless is told they are being blessed, but not by whom. The priest may not bless themselves. Additionally, the priest may use `consecrate <nick>` in PM to consecrate the body of a dead player. If used on a Vengeful Ghost, that ghost will be unable to kill the following night. Should the priest use this ability, they will be unable to participate in the vote that day, and are not counted towards the villager count in terms of determining win conditions (such as if they had been shot by gunner or given narcolepsy totem).
 
 ## Detective
 
-The detective is able to identify someone during the day by using `id <nick>` in PM. Their true role is revealed to the detective with 100% accuracy; however, this accuracy comes at a cost. There is a 40% chance that the detective's identity is revealed to the wolves each time they use their power.
+The detective is able to identify someone during the day by using `id <nick>` in PM. Their true role is revealed to the detective with 100% accuracy, however this accuracy comes at a cost. There is a 40% chance that the detective's identity is revealed to the wolves each time they use their power.
 
 ## Prophet
 
-The prophet is able to receive divine visions of who has a role by using `pray <role>` in PM at night. The first time it is used each night, they are given half of the playerlist, with knowledge that at least one of those players has the specified role. The prophet can then attempt to pray again that night; if successful, the nick of a person with that role will be revealed. The first time they pray, there is a 40% chance they reveal themselves to a person with that role, and should this happen they will be unable to pray again that night. The second time they pray, that chance is increased to 80%. This can be used to identify any role, including templates and hidden roles. If multiple people have the same role, only one person is given each night, and the same person is never given twice for the same role.
+The prophet is able to receive divine visions of who has a role by using `pray <role>` in PM at night. The first time it is used each night, they are given half of the playerlist, with knowledge that at least one of those players has the specified role. The prophet can then attempt to pray again that night, if successful the nick of a person with that role will be revealed. The first time they pray, there is a 40% chance they reveal themselves to a person with that role, should this happen they will be unable to pray again that night. The second time they pray, that chance is increased to 80%. This can be used to identify any role, including templates and hidden roles. If multiple people have the same role, only one person is given each night, and the same person is never given twice for the same role.
 
 For example, say there are two wolves: wolf A and wolf B. The first night, the prophet prays for wolf and receives a list containing wolf A (among others). Should they pray again and were not revealed the first time around, they will receive wolf A directly. Let's assume they do not pray again, but pray for wolf the next night. Since wolf A was already prayed for on a previous night, they will _not_ be shown again even though the prophet did not pray twice. A list containing wolf B will be given on the second night. If the prophet prays for wolf again on the third or any subsequent night, they will be told there are no other wolves, even if they never accurately determined the identities of wolf A or wolf B.
 
@@ -150,15 +150,15 @@ The wolf team wins when the number of players with wolf chat access equal or out
 
 ## Wolf
 
-The wolf is able to kill a target each night by using `kill <nick>` in PM. All of the wolves must collectively agree on a target to end the night phase, but in the case that there is no complete consensus, the player targeted by the most wolves that night will be killed. The wolf can retract their kill by using `retract` in PM. Wolves always die if shot by the gunner.
+The wolf is able to kill a target each night by using `kill <nick>` in PM. All of the wolves must collectively agree on a target. The wolf can retract their kill by using `retract` in PM. Wolves always die if shot by the gunner.
 
 ## Werecrow
 
-The werecrow can kill a target just like the wolves; however, they can also transform into a crow and observe someone at night by using `observe <nick>` in PM. Once a werecrow has chosen to observe someone, they can no longer participate in the kill. Once day breaks, the werecrow is told whether or not the target was in bed all night, where targets that were not in bed all night are all roles that have a night power and used it that night, with the exception of matchmakers, clones, assassins, and turncoats. If the target did not use their power (harlot staying home, timing out night, etc.), they are observed as in bed all night. Werecrows are seen as wolf by the seer and oracle and always die if shot by the gunner.
+The werecrow can kill a target just like the wolves, however they can also transform into a crow and observe someone at night by using `observe <nick>` in PM. Once a werecrow has chosen to observe someone, they can no longer participate in the kill. Once day breaks, the werecrow is told whether or not the target was in bed all night, where targets that were not in bed all night are all roles that have a night power and used their night power that night, with exception of matchmaker, clone, assassin, and turncoat. If the target did not use their power (harlot staying home, timing out night, etc.), they are observed as in bed all night.  Werecrows are seen as wolf by the seer and oracle and always die if shot by the gunner.
 
 ## Wolf Cub
 
-The wolf cub has no inherent powers, besides having access to the wolf chat, but if they die for any reason other than idling out/quitting, the wolves will become angry and will be able to kill two targets the following night. They can do so by using `kill <nick1> [and] <nick2>` in PM. Should all of the wolves and werecrows die, all wolf cubs will immediately turn into wolves; this happens before traitors turn. Wolf cubs are seen as wolf by the seer and oracle and always die if shot by the gunner.
+The wolf cub has no inherent powers, but if they die for any reason other than idling out/quitting, the wolves will become angry and will be able to kill two targets the following night. They can do so by using `kill <nick1> [and] <nick2>` in PM. Should all of the wolves and werecrows die, all wolf cubs will immediately turn into wolves, this happens before traitors turn. Wolf cubs are seen as wolf by the seer and oracle and always die if shot by the gunner.
 
 ## Werekitten
 
@@ -166,13 +166,13 @@ The werekitten is the cutest role of them all. Despite being on the wolf team, t
 
 ## Alpha Wolf
 
-The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite <nick>` command in PM. This special bite command will turn their target into a wolf after 3 nights. An alpha wolf using the bite command cannot also participate in the kill; however, if there are other wolves alive, they are still able to kill normally.
+The alpha wolf acts like a normal wolf, able to use `kill <nick>` in PM. Additionally, they have a once-per-game ability that they can use the night after a wolf, werecrow, wolf cub, or another alpha wolf dies during the day. That night, they can use the `bite <nick>` command in PM. This special bite command will turn their target into a wolf after 3 nights. An alpha wolf using the bite command cannot also participate in the kill, however if there are other wolves alive they are still able to kill normally.
 
 The person who gets bitten knows they are bitten once night ends and are reminded every night, so they can change strategies accordingly. One night will be deducted from the bite timer for each wolf that dies during the transition period, meaning that bitten people may turn into wolves sooner than 3 nights. Once they turn, !stats will still show the roles as if they never turned, meaning nobody knows who it was. Lycans turn immediately when night ends upon being bitten, and people immunized by the doctor are killed instead of being bitten. In either of those cases, you can bite again on a subsequent night provided another wolf dies during the next day.
 
 ## Fallen Angel
 
-The fallen angel is a very rare role that only appears under specific circumstances. The guardian angel will turn into this role if they are successfully bitten by the alpha wolf. This corrupted version of the GA can kill like a wolf and will go right through any form of protection (Guardian angel, bodyguard, protection totem, and monster), killing the player being protected anyway. All bodyguards guarding that player will die, while any guardian angels have a 50% chance of surviving. All guardian angels are also given the assassin template upon turning into fallen angel.
+The fallen angel is a very rare role, that only appears under specific circumstances. The guardian angel will turn into this role if they are successfully bitten by the alpha wolf. This corrupted version of the GA can kill like a wolf and will go right through any form of protection (Guardian angel, bodyguard, protection totem, and monster), killing the player being protected anyway. All bodyguards guarding that player will die, while any guardian angels have a 50% chance of surviving. All guardian angels are also given the assassin template upon turning into fallen angel.
 
 ## Wolf Mystic
 
@@ -188,7 +188,7 @@ The doomsayer is able to peer into the future and see how bad luck will befall s
 
 ## Cultist
 
-The most simple wolf team role, they do not have any special powers or extra information, but they are attempting to help the wolves win. Despite being counted as a "villager" for the wolf team win condition, they win alongside the wolves. Cultists are seen as villagers by the seer and oracle.
+The most simple wolf team role, they do not have any special powers or extra information, but they are attempting to help the wolves win.  Despite being counted as a "villager" for the wolf team win condition, they win alongside the wolves. Cultists are seen as villagers by the seer and oracle.
 
 ## Minion
 
@@ -196,7 +196,7 @@ During the first night only, the minion is told who all of the wolf roles (wolf 
 
 ## Traitor
 
-The traitor has no inherent special powers. However, should all of the wolves and werecrows die, all traitors will immediately turn into wolves. If a traitor dies while still a traitor, or even quits/idles out in that state, they are shown as a villager instead; the only way for the villagers to know someone is a traitor is for the detective to ID them. Traitors are seen as villagers by the seer and oracle.
+The traitor has no inherent special powers. However, should all of the wolves and werecrows die, all traitors will immediately turn into wolves. If a traitor dies while still a traitor, they are shown as a villager instead; the only way for the villagers to know someone is a traitor is for the detective to ID them. Traitors are seen as villagers by the seer and oracle.
 
 ## Hag
 
@@ -216,7 +216,7 @@ Neutral roles have their own win conditions. Some of them may start on one side 
 
 ## Lycan
 
-Lycans have no inherent powers, and begin the game on the village team. However, if a lycan is targeted by the wolves at night, they turn into a wolf instead of dying (thus joining the wolf team). Lycans will revert to being villagers if given an immunization by the doctor, but they will also turn immediately if bitten by alpha wolf. Lycans are seen as villagers by the seer and oracle.
+Lycans have no inherent powers, and begin the game on the village team.  However, if a lycan is targeted by the wolves at night, they turn into a wolf instead of dying (thus joining the wolf team). Lycans will revert to being villagers if given an immunization by the doctor, they will also turn immediately if bitten by alpha wolf. Lycans are seen as villagers by the seer and oracle.
 
 ## Turncoat
 
@@ -224,15 +224,15 @@ The turncoat is able to switch between the village and wolf side at will during 
 
 ## Vengeful Ghost
 
-If the vengeful ghost dies for any reason other than idling out/quitting, they swear revenge on the team that killed them. While alive, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default). Once they die, they join the team opposite of the one they swore revenge on. Each night after they die, they must kill someone on the team they swore revenge on; a list of players on that team is presented to them and they must kill one of them by using `kill <nick>` in PM. If they do not select a target before night ends, one will be selected at random. The vengeful ghost is seen as a villager by the seer and oracle. The vengeful ghost is a hidden role, meaning that not even the player who is the vengeful ghost knows their own role until they die or the detective IDs them.
+If the vengeful ghost dies for any reason other than idling out/quitting, they swear revenge on the team that killed them. While alive, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default).  Once they die, they join the team opposite of the one they swore revenge on. Each night after they die, they must kill someone on the team they swore revenge on; a list of players on that team is presented to them and they must kill one of them by using `kill <nick>` in PM. If they do not select a target before night ends, one will be selected at random.  The vengeful ghost is seen as a villager by the seer and oracle.  The vengeful ghost is a hidden role, meaning that not even the player who is the vengeful ghost knows their own role until they die or the detective IDs them.
 
 ## Amnesiac
 
-The amnesiac forgot who they are; they see themselves as villagers, and need to wait until night 3 before they remember what their actual role is. An amnesiac cannot use their special powers until they remember their role. While still forgetful, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default). Once they remember their role they join the appropriate team and all rules of their normal role apply. The augur, detective, and sorcerer are able to correctly identify the amnesiac's real role, even while they still do not remember.
+The amnesiac forgot who they are, and need to wait until night 3 before they remember what their actual role is. An amnesiac cannot use their special powers until they remember their role. While still forgetful, they win alongside the default role (e.g. wins with the village if villagers are default, and wins with wolves if cultists are default).  Once they remember their role they join the appropriate team and all rules of their normal role apply. The augur, detective, and sorcerer are able to correctly identify the amnesiac's real role, even while they still do not remember.
 
 ## Clone
 
-During the first night, the clone chooses someone to copy by using `clone <nick>` in PM. If their target dies for any reason, the clone inherits the target's role (but NOT their templates) and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle. If a clone forgets to pick a target on night one, it will pick a random target for them automatically.
+During the first night, the clone chooses someone to copy by using `clone <nick>` in PM. If their target dies for any reason, the clone turns into the target's role (but NOT templates) and joins the appropriate team. The clone wins in addition to the normal winners if they are alive at the end of the game without having transformed, or whatever the win conditions are for the roles they transformed into. The clone is seen as a villager by the seer and oracle. If a clone forgets to pick a target on night one, it will pick a random target for them automatically.
 
 ## Crazed Shaman
 
@@ -278,11 +278,11 @@ A cursed villager is seen as a wolf by the seer and oracle. Seers, oracles, wolv
 
 ## Blessed Villager
 
-A blessed villager is very difficult to kill; they must either be voted or targeted twice in the same night in order to die. A blessed villager protected from death this way does not print out any special message, making it sometimes seem like the wolves did not kill that night or targeted other difficult-to-kill roles such as monster. A blessed villager is not protected against a fallen angel, however. By default, only regular villagers may be blessed villagers, and even then the template is never given out to gunners, assassins, or cursed villagers.
+A blessed villager is very difficult to kill, they must either be voted or targeted twice in the same night in order to die. A blessed villager protected from death this way does not print out any special message, making it sometimes seem like the wolves did not kill that night or they targeted other difficult-to-kill roles such as monster. A blessed villager is not protected against a fallen angel, however. By default, only regular villagers may be blessed villagers, and even then the template is never given out to gunners, assassins, or cursed villagers.
 
 ## Gunner
 
-A gunner is given a gun that shoots special silver bullets. They can use the gun by using `!shoot <nick>` in channel during the day. If a wolf team member who can kill is shot, they die immediately. Every other role has a small chance of dying but will probably just be wounded instead. A wounded person is unable to participate in the vote and will cause the number of wolves vs villagers to be recalculated to determine if the wolf team wins. The gunner also has a chance to miss and for the gun to explode, killing the gunner. Wolf team roles, fools, and lycans may never be the gunner. If a gunner is killed by the wolves at night and they have bullets remaining, they have a 25% chance to kill a wolf. If there are bullets remaining after that, the wolves will pick up the gun and have 1 bullet at their disposal.
+A gunner is given a gun that shoots special silver bullets. They can use the gun by using `!shoot <nick>` in channel during the day. If a wolf, werecrow, or wolf cub is hit, they die immediately. Every other role has a small chance of dying but will probably just be wounded instead. A wounded person is unable to participate in the vote and will cause the number of wolves vs villagers to be recalculated to determine if the wolf team wins. The gunner also has a chance to miss and for the gun to explode, killing the gunner. Wolf team roles, fools, and lycans may never be the gunner. If a gunner is killed by the wolves at night and they have bullets remaining, they have a 25% chance to kill a wolf. If there are bullets remaining after that, the wolves will pick up the gun and have 1 bullet at their disposal.
 
 ## Sharpshooter
 
