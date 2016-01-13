@@ -70,7 +70,7 @@ Once per game at night, the hunter may kill someone by using `kill <nick>` in PM
 
 ## Vigilante
 
-Every night, the vigilante may kill someone by using `kill <nick>` in PM, or `pass` in PM if they do not wish to kill that night. If they kill a wolf role (wolf, alpha wolf, wolf mystic, wolf cub, werekitten, werecrow, fallen angel), doomsayer, succubus, demoniac, or monster, that target dies. Otherwise, if their target is not any of those roles, the vigilante dies with the target.
+Every night, the vigilante may kill someone by using `kill <nick>` in PM, or `pass` in PM if they do not wish to kill that night. If they kill a wolf role (wolf, alpha wolf, wolf mystic, wolf cub, werekitten, werecrow, fallen angel, doomsayer), succubus, demoniac, or monster, that target dies. Otherwise, if their target is not any of those roles, the target still dies, but so does the vigilante.
 
 ## Shaman
 
