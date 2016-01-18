@@ -1,4 +1,4 @@
-There are 16 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 9 of the 16 are picked randomly during play, and another 7 can only be picked by a majority vote.
+There are 17 different game modes in lykos. They each have different rolesets and some have a few alternate settings also. 9 of the 17 are picked randomly during play, and another 8 can only be picked by a majority vote.
 
 If nobody uses !game to vote for a game mode, a random one will be picked with the frequencies listed below. If players do use !game, then it will make that game mode more likely to appear (increasing the frequency by 15). If at least half (>=50%) of the players vote for a specific game mode, it will be guaranteed to appear as long as there are enough players. Votes for game modes which there are not enough or too many players for will be ignored.
 
@@ -97,3 +97,10 @@ Win conditions are modified. For village to win, they must kill every wolf _whil
 **Players:** 8 - 24<br />
 **Frequency:** 0<br />
 In this game mode, the default role is matchmaker, and there are only two wolves (more added at 13p, 17p, 21p, and 24p). Usually almost every player is involved in a long chain of lovers. Win conditions are changed; if all remaining players are in a single "cluster" of lovers, they all win. Monster and mad scientist also join in at 12p and 18p respectively.
+
+## Maelstrom
+**Players:** 8 - 24<br />
+**Frequency:** 0<br />
+Similar to 'random' gamemode, this mode generates a random roleset and provides everyone with a role. The difference is that roles are reassigned every night, meaning you will swap teams often. Every role can appear, except for amnesiac, clone, and dullahan. Matchmaker also does not appear past night one. On night one templates are assigned which do persist through the entire game. Up to 2-4 of every template can appear, besides blessed villager which only appears with exceedingly rare frequency. Roles are assigned so that there is always at least one wolf who is able to kill and that the game doesn't immediately end, but besides that there are no balance guarantees.
+
+Some other settings are also changed, the mad scientist always gets a new target when one target dies (skipping the dead player), and lovers can win when the fool is lynched. 
