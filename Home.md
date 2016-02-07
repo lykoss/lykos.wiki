@@ -1,3 +1,9 @@
+# The wiki has moved to https://werewolf.chat/Main_Page
+
+This wiki will continue working until we update lykos' `!wiki` command.
+
+---
+
 # Village Team
 
 The village team wins when they lynch or otherwise kill every player with a wolf role. Other members of the wolf team do not count towards determining this win condition.
