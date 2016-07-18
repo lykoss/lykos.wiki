@@ -281,7 +281,7 @@ Entranced players are unable to target the succubus with non-beneficial commands
 
 ## Dullahan
 
-The dullahan is given a list of players at the start of the game that they need to kill. To achieve this, they can kill someone each night by using `kill <nick>` in PM. If all of the players in the list are dead at the end of the game, the dullahan wins in addition to the normal winners. The dullahan does not need to directly kill all of the players in the list in order to win, nor do they need to survive until the end. Should the village attempt to kill the dullahan, they can expect consequences; the dullahan will take kill one random person on their lynch in a last-ditch effort before they bite the dust. If everyone on the dullahan's list is already dead, the dullahan does not have any special effect on death.
+The dullahan is given a list of players at the start of the game that they need to kill. To achieve this, they can kill someone each night by using `kill <nick>` in PM. If all of the players in the list are dead at the end of the game, the dullahan wins in addition to the normal winners. The dullahan does not need to directly kill all of the players in the list in order to win, nor do they need to survive until the end. Should the village attempt to kill the dullahan, they can expect consequences; the dullahan will kill one random person on their lynch in a last-ditch effort before they bite the dust. If everyone on the dullahan's list is already dead, the dullahan does not have any special effect on death.
 
 # Templates
 
